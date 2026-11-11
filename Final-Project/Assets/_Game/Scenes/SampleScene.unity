@@ -194,6 +194,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 9005220659476430823, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
       insertIndex: -1
       addedObject: {fileID: 234564017}
+    - targetCorrespondingSourceObject: {fileID: 9005220659476430823, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 234564018}
   m_SourcePrefab: {fileID: 100100000, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
 --- !u!1 &234564016 stripped
 GameObject:
@@ -213,6 +216,23 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FixedDistanceSpawner
   bottlePrefab: {fileID: 100, guid: ff8f54817ed643619fb35acf46f979b2, type: 3}
+--- !u!114 &234564018
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 234564016}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99a6367dd21400147a1987217e8e50c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RaycastSpawner
+  workLightPrefab: {fileID: 7099791787741015571, guid: 2e8e05cdaa3b4d34fb5a91f845642b60, type: 3}
+  placementLayers:
+    serializedVersion: 2
+    m_Bits: 256
+  maxDistance: 30
 --- !u!1001 &363971824
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -484,7 +504,7 @@ GameObject:
   - component: {fileID: 833988997}
   - component: {fileID: 833988996}
   - component: {fileID: 833988995}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Terrain
   m_TagString: Untagged
   m_Icon: {fileID: 0}
