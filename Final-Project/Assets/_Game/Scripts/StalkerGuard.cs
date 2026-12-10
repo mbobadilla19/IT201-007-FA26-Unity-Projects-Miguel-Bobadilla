@@ -52,6 +52,7 @@ public sealed class StalkerGuard : MonoBehaviour
     private float startedAt;
     private float nextRepath;
     private float nextAlert;
+    private float stunnedUntil;
     private bool chasing;
     private bool caught;
     private bool warnedAboutNavMesh;
@@ -74,6 +75,17 @@ public sealed class StalkerGuard : MonoBehaviour
     {
         initialRotation = transform.rotation;
         startedAt = Time.time;
+        // The agent navigates; a collider makes physical bottle hits register.
+        bool hasSolidCollider = false;
+        foreach (Collider shape in GetComponentsInChildren<Collider>())
+            if (shape.enabled && !shape.isTrigger) hasSolidCollider = true;
+        if (!hasSolidCollider)
+        {
+            CapsuleCollider body = gameObject.AddComponent<CapsuleCollider>();
+            body.center = Vector3.up * 0.9f;
+            body.height = 1.8f;
+            body.radius = 0.3f;
+        }
         if (player == null)
         {
             GameObject found = GameObject.FindGameObjectWithTag("Player");
@@ -110,7 +122,7 @@ public sealed class StalkerGuard : MonoBehaviour
 
     private void Update()
     {
-        if (caught || player == null) return;
+        if (caught || player == null || Time.time < stunnedUntil) return;
         float elapsed = Time.time - startedAt;
         if (!chasing && scanFullCircle)
         {
@@ -179,6 +191,13 @@ public sealed class StalkerGuard : MonoBehaviour
             nextRepath = Time.time + repathInterval;
         }
         SetAnimation(agent.velocity.sqrMagnitude > 0.04f ? chaseState : idleState);
+    }
+
+    public void Stun(float seconds)
+    {
+        if (caught) return;
+        stunnedUntil = Mathf.Max(stunnedUntil, Time.time + Mathf.Max(0.1f, seconds));
+        StopPursuit();
     }
 
     private void StopPursuit()
@@ -251,6 +270,8 @@ public sealed class StalkerGuard : MonoBehaviour
         if (caught)
             GUI.Box(new Rect((Screen.width - 440f) / 2f, (Screen.height - 90f) / 2f, 440f, 90f),
                 "He caught you.\nRestarting the office...");
+        else if (Time.time < stunnedUntil)
+            GUI.Box(new Rect((Screen.width - 320f) / 2f, 65f, 320f, 35f), "Stalker stunned. Run!");
         else if (chasing)
         {
             if (labelStyle == null)
