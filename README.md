@@ -14,7 +14,7 @@ a rabbit companion, and character dialogue.
 
 [Project files and details](Roll-A-Carrot/)
 
-## Project 2: Watched
+## 👻Project 2: Watched
 
 A first-person horror game where a normal trip to work starts feeling wrong.
 Explore a house, a parking garage, and a dark office while someone watches you.
