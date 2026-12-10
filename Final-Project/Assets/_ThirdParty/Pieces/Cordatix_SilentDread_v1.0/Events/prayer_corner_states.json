@@ -1,0 +1,172 @@
+{
+ "piece": "Prayer Corner",
+ "fps": 30,
+ "clips": {
+  "Praying": {
+   "frames": 121,
+   "seconds": 4.0,
+   "loop": true
+  },
+  "Still": {
+   "frames": 121,
+   "seconds": 4.0,
+   "loop": true
+  },
+  "Glance": {
+   "frames": 121,
+   "seconds": 4.0,
+   "loop": true
+  },
+  "Turned": {
+   "frames": 121,
+   "seconds": 4.0,
+   "loop": true
+  },
+  "Gone": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true
+  },
+  "StopPraying": {
+   "frames": 79,
+   "seconds": 2.6,
+   "loop": false
+  },
+  "StopPrayingHalf": {
+   "frames": 79,
+   "seconds": 2.6,
+   "loop": false
+  }
+ },
+ "states": [
+  {
+   "name": "praying",
+   "clip": "Praying",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "still",
+   "clip": "Still",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "glance",
+   "clip": "Glance",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": true,
+   "turns_only_unseen": true,
+   "look_limits_deg": {
+    "yaw": 25.0,
+    "down": 0.0,
+    "up": 0.0
+   }
+  },
+  {
+   "name": "turned",
+   "clip": "Turned",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": true,
+   "turns_only_unseen": true,
+   "look_limits_deg": {
+    "yaw": 95.0,
+    "down": 0.0,
+    "up": 12.0
+   }
+  },
+  {
+   "name": "gone",
+   "clip": "Gone",
+   "hides_meshes": [
+    "Nun"
+   ],
+   "looks_at_player": false
+  }
+ ],
+ "transitions": [
+  {
+   "clip": "StopPraying",
+   "from": "praying",
+   "to": "still",
+   "exit_time": 0.0,
+   "exit_seconds": 0.0
+  },
+  {
+   "clip": "StopPrayingHalf",
+   "from": "praying",
+   "to": "still",
+   "exit_time": 0.5,
+   "exit_seconds": 2.0
+  }
+ ],
+ "start": "praying",
+ "triggers": [
+  {
+   "on": "enter",
+   "to": [
+    "still"
+   ],
+   "when_in": [
+    "praying"
+   ]
+  },
+  {
+   "on": "unseen",
+   "to": [
+    "gone"
+   ],
+   "when_in": [
+    "turned"
+   ]
+  },
+  {
+   "on": "unseen",
+   "to": [
+    "glance",
+    "turned"
+   ],
+   "when_in": [
+    "still",
+    "glance"
+   ]
+  },
+  {
+   "on": "approach",
+   "to": [
+    "turned"
+   ],
+   "when_in": [
+    "still",
+    "glance"
+   ]
+  }
+ ],
+ "unseen_delay_s": 0.75,
+ "approach_m": 1.4,
+ "look_at": {
+  "bones": [
+   [
+    "Neck",
+    0.5
+   ],
+   [
+    "Head",
+    0.5
+   ]
+  ],
+  "limits_deg": {
+   "yaw": 95.0,
+   "down": 5.0,
+   "up": 12.0
+  }
+ }
+}

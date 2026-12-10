@@ -1,0 +1,154 @@
+{
+ "piece": "Under the Tablecloth",
+ "fps": 30,
+ "clips": {
+  "Shifting": {
+   "frames": 109,
+   "seconds": 3.6,
+   "loop": true
+  },
+  "Feet": {
+   "frames": 145,
+   "seconds": 4.8,
+   "loop": true
+  },
+  "Turned": {
+   "frames": 145,
+   "seconds": 4.8,
+   "loop": true
+  },
+  "Breathing": {
+   "frames": 145,
+   "seconds": 4.8,
+   "loop": true
+  },
+  "Gone": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true
+  },
+  "Settle": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": false
+  },
+  "SettleRight": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": false
+  }
+ },
+ "states": [
+  {
+   "name": "shifting",
+   "clip": "Shifting",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "feet",
+   "clip": "Feet",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "turned",
+   "clip": "Turned",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": true,
+   "turns_only_unseen": true,
+   "look_limits_deg": {
+    "yaw": 120.0,
+    "down": 0.0,
+    "up": 0.0
+   }
+  },
+  {
+   "name": "breathing",
+   "clip": "Breathing",
+   "hides_meshes": [
+    "Feet",
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "gone",
+   "clip": "Gone",
+   "hides_meshes": [
+    "Feet"
+   ],
+   "looks_at_player": false
+  }
+ ],
+ "transitions": [
+  {
+   "clip": "Settle",
+   "from": "shifting",
+   "to": "feet",
+   "exit_time": 0.2222,
+   "exit_seconds": 0.8
+  },
+  {
+   "clip": "SettleRight",
+   "from": "shifting",
+   "to": "feet",
+   "exit_time": 0.7222,
+   "exit_seconds": 2.6
+  }
+ ],
+ "start": "shifting",
+ "triggers": [
+  {
+   "on": "enter",
+   "to": [
+    "feet"
+   ],
+   "when_in": [
+    "shifting"
+   ]
+  },
+  {
+   "on": "unseen",
+   "to": [
+    "turned",
+    "breathing"
+   ],
+   "when_in": [
+    "feet",
+    "turned"
+   ]
+  },
+  {
+   "on": "approach",
+   "to": [
+    "gone"
+   ],
+   "when_in": [
+    "turned",
+    "breathing"
+   ]
+  }
+ ],
+ "unseen_delay_s": 0.75,
+ "approach_m": 1.3,
+ "look_at": {
+  "bones": [
+   [
+    "Feet",
+    1.0
+   ]
+  ],
+  "limits_deg": {
+   "yaw": 120.0,
+   "down": 0.0,
+   "up": 0.0
+  }
+ }
+}

@@ -1,0 +1,9 @@
+prop,spot,kind,x_m,y_m,z_m,faces,served,reserved,look_at_x_y_z
+departures_board,Reader,LOOK,0,0,1.8,the prop (-Z),,,0 2.027 0.1
+newsstand_kiosk,Customer,COUNTER,0,0,0.82,the prop (-Z),yes,,
+newsstand_kiosk,Clerk,COUNTER,0,0,0.03,the prop's front (+Z),,yes,
+station_bench,Seat1,SEAT,-0.64,0,0.31,the prop's front (+Z),,,
+station_bench,Seat2,SEAT,0,0,0.31,the prop's front (+Z),,,
+station_bench,Seat3,SEAT,0.64,0,0.31,the prop's front (+Z),,,
+ticket_booth,Counter,COUNTER,0,0,1.02,the prop (-Z),yes,,
+ticket_booth,Clerk,DESK,0,0,0.02,the prop's front (+Z),,yes,

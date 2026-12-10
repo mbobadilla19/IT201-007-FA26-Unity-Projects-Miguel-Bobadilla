@@ -1,0 +1,10 @@
+clip,frame,seconds,normalized_time,event
+Shifting,18,0.6000,0.1667,step
+Shifting,30,1.0000,0.2778,step
+Shifting,72,2.4000,0.6667,step
+Shifting,84,2.8000,0.7778,step
+Feet,72,2.4000,0.5000,breath
+Turned,72,2.4000,0.5000,breath
+Breathing,60,2.0000,0.4167,breath
+Settle,44,1.4667,0.7333,step
+SettleRight,44,1.4667,0.7333,step

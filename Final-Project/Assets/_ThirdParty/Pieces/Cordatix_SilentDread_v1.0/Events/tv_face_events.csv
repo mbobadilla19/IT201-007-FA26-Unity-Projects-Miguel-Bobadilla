@@ -1,0 +1,13 @@
+clip,frame,seconds,normalized_time,event
+Static,0,0.0000,0.0000,static
+Static,18,0.6000,0.5000,hum
+Face,0,0.0000,0.0000,hum
+Face,54,1.8000,0.5000,breath
+Close,0,0.0000,0.0000,hum
+TurnOn,9,0.3000,0.2500,static
+TurnOn,18,0.6000,0.5000,hum
+FaceIn,0,0.0000,0.0000,static
+FaceIn,69,2.3000,0.9583,sting
+TurnOff,14,0.4667,0.3889,static
+TurnOffHalf,14,0.4667,0.3889,static
+TurnOffPrint,14,0.4667,0.3889,static

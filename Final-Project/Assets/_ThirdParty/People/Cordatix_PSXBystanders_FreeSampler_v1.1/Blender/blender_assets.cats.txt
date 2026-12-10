@@ -1,0 +1,10 @@
+# This is an Asset Catalog Definition file for Blender.
+#
+# Empty lines and lines starting with `#` will be ignored.
+# The first non-ignored line should be the version indicator.
+# Other lines are of the format "UUID:catalog/path/for/assets:simple catalog name"
+
+VERSION 1
+
+150ac844-a70d-567b-9ebc-b71913122710:Cordatix/PSX Bystanders NPC Pack/People:Cordatix-PSX Bystanders NPC Pack-People
+c31aa6c9-6b29-5739-b0fe-d18da0029d6e:Cordatix/PSX Bystanders NPC Pack/Props:Cordatix-PSX Bystanders NPC Pack-Props

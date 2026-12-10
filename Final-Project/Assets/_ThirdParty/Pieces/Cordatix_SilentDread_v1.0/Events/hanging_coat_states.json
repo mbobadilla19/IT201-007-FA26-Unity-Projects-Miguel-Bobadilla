@@ -1,0 +1,134 @@
+{
+ "piece": "Hanging Coat Illusion",
+ "fps": 30,
+ "clips": {
+  "Hanging": {
+   "frames": 121,
+   "seconds": 4.0,
+   "loop": true
+  },
+  "Leaning": {
+   "frames": 121,
+   "seconds": 4.0,
+   "loop": true
+  },
+  "Closer": {
+   "frames": 121,
+   "seconds": 4.0,
+   "loop": true
+  },
+  "Gone": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true
+  }
+ },
+ "states": [
+  {
+   "name": "hanging",
+   "clip": "Hanging",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "leaning",
+   "clip": "Leaning",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "closer",
+   "clip": "Closer",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": true,
+   "turns_only_unseen": true,
+   "look_limits_deg": {
+    "yaw": 180.0,
+    "down": 0.0,
+    "up": 0.0
+   }
+  },
+  {
+   "name": "gone",
+   "clip": "Gone",
+   "hides_meshes": [
+    "Coat"
+   ],
+   "looks_at_player": true,
+   "turns_only_unseen": true,
+   "look_limits_deg": {
+    "yaw": 180.0,
+    "down": 0.0,
+    "up": 0.0
+   }
+  }
+ ],
+ "transitions": [],
+ "start": "hanging",
+ "triggers": [
+  {
+   "on": "enter",
+   "to": [
+    "leaning"
+   ],
+   "when_in": [
+    "hanging"
+   ],
+   "delay_s": 3.0
+  },
+  {
+   "on": "unseen",
+   "to": [
+    "closer",
+    "gone"
+   ],
+   "when_in": [
+    "leaning",
+    "closer"
+   ]
+  }
+ ],
+ "unseen_delay_s": 0.75,
+ "approach_m": 1.2,
+ "look_at": {
+  "bones": [
+   [
+    "Turn",
+    1.0
+   ]
+  ],
+  "limits_deg": {
+   "yaw": 180.0,
+   "down": 0.0,
+   "up": 0.0
+  }
+ },
+ "clamp": {
+  "bones": [
+   "Step"
+  ],
+  "spin_bones": [],
+  "gap_m": 0.9,
+  "front_m": 0.0,
+  "moves_m_by_state": {
+   "hanging": {
+    "Step": 0.0
+   },
+   "leaning": {
+    "Step": 0.0
+   },
+   "closer": {
+    "Step": 0.6
+   },
+   "gone": {
+    "Step": 0.6
+   }
+  }
+ }
+}

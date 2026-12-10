@@ -1,0 +1,2 @@
+prop,light,x_m,y_m,z_m,colour,energy,range_m,shadow
+station_lamp,Lamp,0,2.35,-0,#ffe6bd,1,7,

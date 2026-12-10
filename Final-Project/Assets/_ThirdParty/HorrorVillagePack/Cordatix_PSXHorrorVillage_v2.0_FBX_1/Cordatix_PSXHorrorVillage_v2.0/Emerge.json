@@ -1,0 +1,45 @@
+{
+ "about": "Where something would climb out of Cordatix PSX Horror Village's props: each variant's file name and the place, in metres in the variant's own space (+Y up, its front +Z), of the middle of its opening; the grave's pit and the cellar's ladder go down 1.2 m under it. In Godot each scene has a Marker3D named Emerge there.",
+ "emerge": {
+  "cellar_hatch__open": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cellar_hatch__open_abandoned": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coffin__open": [
+   0.0,
+   0.07,
+   0.0
+  ],
+  "coffin__open_abandoned": [
+   0.0,
+   0.07,
+   0.0
+  ],
+  "grave_open": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "grave_open__dug_abandoned": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tomb_chest__open": [
+   0.0,
+   0.3,
+   0.0
+  ],
+  "tomb_chest__open_abandoned": [
+   0.0,
+   0.3,
+   0.0
+  ]
+ }
+}

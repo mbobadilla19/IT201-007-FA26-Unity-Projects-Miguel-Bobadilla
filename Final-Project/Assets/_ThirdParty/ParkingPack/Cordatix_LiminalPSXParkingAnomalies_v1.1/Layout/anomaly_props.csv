@@ -1,0 +1,58 @@
+anomaly,node,file,x,y,z,turn_y_degrees,in_layout_extras,note
+way_out_points_back,Props/SignWayOutTurned0,sign_way_out_turned,14.0,0.0,0.0,-90.0,way_out_points_back_Props_SignWayOutTurned0,shown with the anomaly
+column_painted_out,Props/ColumnPaintPatch0,column_paint_patch,10.775,1.18,5.0,-90.0,column_painted_out_Props_ColumnPaintPatch0,shown with the anomaly
+column_painted_out,Props/ColumnPaintPatch1,column_paint_patch,11.225,1.18,5.0,90.0,column_painted_out_Props_ColumnPaintPatch1,shown with the anomaly
+car_headlights_on,Wash,,15.0,0.7,-8.53,0.0,car_headlights_on_Wash,"its light (energy 1.5, range 4.5 m, colour #fff0cc, no shadow), on while shown"
+car_across_bays,Level/Cars/Car02,,16.3,0.0,-6.05,4.0,car_across_bays_Level_Cars_Car02,"where the clean level's car stands with the anomaly (moved, not a model of its own)"
+car_in_aisle,Props/CarHatchbackSilver0,car_hatchback__silver,21.55,0.0,9.6,176.0,car_in_aisle_Props_CarHatchbackSilver0,"shown with the anomaly, solid"
+car_nose_out,Props/CarHatchbackNavy0,car_hatchback__navy,26.28,0.0,4.3333,90.0,car_nose_out_Props_CarHatchbackNavy0,"shown with the anomaly, solid"
+cars_twins,Props/CarEstateSilver0,car_estate__silver,25.98,0.0,9.6667,-90.0,cars_twins_Props_CarEstateSilver0,"shown with the anomaly, solid"
+cars_twins,Props/CarEstateSilver1,car_estate__silver,25.98,0.0,12.3333,-90.0,cars_twins_Props_CarEstateSilver1,"shown with the anomaly, solid"
+car_gone,Props/CarOilStain0,car_oil_stain,26.7,0.0,15.0,0.0,car_gone_Props_CarOilStain0,shown with the anomaly
+car_moved_bay,Props/CarEstateBeige0,car_estate__beige,9.6667,0.0,-5.98,0.0,car_moved_bay_Props_CarEstateBeige0,"shown with the anomaly, solid"
+car_moved_bay,Props/CarEstateBeige0,car_estate__beige,7.0,0.0,-5.98,0.0,car_moved_bay_Props_CarEstateBeige0_moved,where it stands after its move (live: once nobody sees it)
+car_moved_bay,Props/CarEstateBeige0/TailGlow,,9.6667,0.66,-3.52,0.0,car_moved_bay_Props_CarEstateBeige0_TailGlow,"its light (energy 0.35, range 1.6 m, colour #ff291a, no shadow), on while shown"
+trolley_in_aisle,Props/ShoppingTrolley0,shopping_trolley,9.3,0.0,-1.3,25.0,trolley_in_aisle_Props_ShoppingTrolley0,"shown with the anomaly, solid"
+cones_half_aisle,Props/TrafficCone0,traffic_cone,17.6,0.0,6.5,0.0,cones_half_aisle_Props_TrafficCone0,"shown with the anomaly, solid"
+cones_half_aisle,Props/TrafficCone1,traffic_cone,18.25,0.0,6.5,12.0,cones_half_aisle_Props_TrafficCone1,"shown with the anomaly, solid"
+cones_half_aisle,Props/TrafficCone2,traffic_cone,18.9,0.0,6.5,-8.0,cones_half_aisle_Props_TrafficCone2,"shown with the anomaly, solid"
+cones_half_aisle,Props/TrafficCone3,traffic_cone,19.55,0.0,6.5,6.0,cones_half_aisle_Props_TrafficCone3,"shown with the anomaly, solid"
+cones_half_aisle,Props/TrafficCone4,traffic_cone,20.2,0.0,6.5,-14.0,cones_half_aisle_Props_TrafficCone4,"shown with the anomaly, solid"
+tyre_at_column,Props/SpareWheel0,spare_wheel,11.0,0.0,-4.553,0.0,tyre_at_column_Props_SpareWheel0,"shown with the anomaly, solid"
+help_call_light,CallLight,,17.53,1.253,10.4,0.0,help_call_light_CallLight,"its light (energy 0.12, range 1 m, colour #ffad4d, no shadow), on while shown"
+extinguisher_on_floor,Props/ExtinguisherLying0,extinguisher_lying,17.5,0.0,12.6,90.0,extinguisher_on_floor_Props_ExtinguisherLying0,"shown with the anomaly, solid"
+oil_pool,Props/OilPool0,oil_pool,23.16,0.0,1.667,-90.0,oil_pool_Props_OilPool0,shown with the anomaly
+camera_turned,RecordLamp,,17.6,2.18,-2.6,0.0,camera_turned_RecordLamp,"its light (energy 0.18, range 1.5 m, colour #ff1f14, no shadow), on while shown; it turns with the camera's head, as the head turns to the player"
+soffit_lower,Props/SoffitDrop0,soffit_drop,0.0,0.0,0.0,0.0,soffit_lower_Props_SoffitDrop0,shown with the anomaly; its model's top 2.6 m above its origin: here from 2.30 to 2.60 m up
+soffit_lower,Level/Services/SprinklerB_6,,21.0,-0.0666,11.2906,90.0,soffit_lower_Level_Services_SprinklerB_6,"where the model of the level's `Level_Services_SprinklerB_6` (in parking_level) stands with the anomaly, moved with the lowered soffit, also turned 0 degrees about X and 4.35 about Z (Godot's order: Y, then X, then Z), scaled 1.015 x 1 x 1"
+soffit_lower,Level/Services/SprinklerB_7,,21.0,-0.2188,13.3205,90.0,soffit_lower_Level_Services_SprinklerB_7,"where the model of the level's `Level_Services_SprinklerB_7` (in parking_level) stands with the anomaly, moved with the lowered soffit, also turned 0 degrees about X and 4.35 about Z (Godot's order: Y, then X, then Z), scaled 1.015 x 1 x 1"
+soffit_lower,Level/Services/SprinklerB_8,,21.0,-0.3,15.5,90.0,soffit_lower_Level_Services_SprinklerB_8,"where the model of the level's `Level_Services_SprinklerB_8` (in parking_level) stands with the anomaly, moved with the lowered soffit"
+soffit_lower,Level/Services/SprinklerB_9,,21.0,-0.3,17.5,90.0,soffit_lower_Level_Services_SprinklerB_9,"where the model of the level's `Level_Services_SprinklerB_9` (in parking_level) stands with the anomaly, moved with the lowered soffit"
+soffit_lower,Level/Cameras/CameraB/Mesh,,22.4,2.185,17.6,0.0,soffit_lower_Level_Cameras_CameraB_Mesh,"where the model of the level's `Level_Cameras_CameraB` (in parking_level) stands with the anomaly, moved with the lowered soffit, scaled 1 x 0.05 x 1; its part `Level_Cameras_CameraB_Head` keeps its place and size (in parking_level.glb it hangs under `Level_Cameras_CameraB`: keep it where it stands as you move the rest)"
+soffit_lower,Level/Signs/StairsOn,,17.2,2.1,16.0,90.0,soffit_lower_Level_Signs_StairsOn,"where the model of the level's `Level_Signs_StairsOn` (in parking_level) stands with the anomaly, moved with the lowered soffit"
+soffit_lower,Level/Lights/Batten20/Mesh,,26.0,-0.1802,12.8055,90.0,soffit_lower_Level_Lights_Batten20_Mesh,"where the model of the level's `Level_Lights_Batten20` (in parking_level) stands with the anomaly, moved with the lowered soffit, also turned 0 degrees about X and 4.29 about Z (Godot's order: Y, then X, then Z); its light stays where it was"
+soffit_lower,Level/Lights/Batten10/Mesh,,20.0,-0.3,17.0,90.0,soffit_lower_Level_Lights_Batten10_Mesh,"where the model of the level's `Level_Lights_Batten10` (in parking_level) stands with the anomaly, moved with the lowered soffit; its light stays where it was"
+soffit_lower,Level/Lights/Batten09/Mesh,,20.0,-0.1802,12.8055,90.0,soffit_lower_Level_Lights_Batten09_Mesh,"where the model of the level's `Level_Lights_Batten09` (in parking_level) stands with the anomaly, moved with the lowered soffit, also turned 0 degrees about X and 4.29 about Z (Godot's order: Y, then X, then Z); its light stays where it was"
+daylight,Props/SkyDay0,sky_day,7.0,0.0,-42.0,0.0,daylight_Props_SkyDay0,shown with the anomaly
+daylight,Props/SkyDay1,sky_day,62.0,0.0,13.0,-90.0,daylight_Props_SkyDay1,shown with the anomaly
+daylight,Props/SkyDomeDay2,sky_dome_day,13.0,0.0,5.5,0.0,daylight_Props_SkyDomeDay2,shown with the anomaly
+ramp_shutter_up,Props/RampLamp0,ramp_lamp,11.5,1.45,11.3,90.0,ramp_shutter_up_Props_RampLamp0,shown with the anomaly
+ramp_shutter_up,Props/RampLamp0/Light,,11.85,1.45,11.3,0.0,ramp_shutter_up_Props_RampLamp0_Light,"its light (energy 2.4, range 3.5 m, colour #e6f5f2, no shadow), on while shown"
+man_in_car,Person,man_in_car,25.88,0.34,6.62,90.0,man_in_car_Person,the person (GLB/FBX with its clips; its origin at the feet)
+man_in_car,PersonLight,,26.02,1.28,7.0,0.0,man_in_car_PersonLight,"a light on the person only (energy 1.6, range 1.4 m, colour #ffebc7, no shadow), on while shown"
+man_in_car,PersonLight2,,25.23,1.3,7.06,0.0,man_in_car_PersonLight2,"a light on the person only (energy 1.2, range 1.5 m, colour #dbf2ed, no shadow), on while shown"
+attendant_at_pay_machine,Person,attendant,0.4,0.0,2.3,-149.0,attendant_at_pay_machine_Person,the person (GLB/FBX with its clips; its origin at the feet)
+attendant_at_pay_machine,Body/Shape0,,0.4,0.86,2.3,0.0,attendant_at_pay_machine_Body_Shape0,"its collision while shown: a capsule 0.24 m in radius, 1.72 m tall, centred here"
+attendant_at_pay_machine,PersonLight,,1.55,1.7,1.95,0.0,attendant_at_pay_machine_PersonLight,"a light on the person only (energy 1.4, range 3 m, colour #dbf2ed, no shadow), on while shown"
+attendant_at_pay_machine,PersonLight2,,-0.115,1.7,1.443,0.0,attendant_at_pay_machine_PersonLight2,"a light on the person only (energy 0.8, range 2.6 m, colour #dbf2ed, no shadow), on while shown"
+woman_with_keys,Person,woman_with_keys,26.45,0.0,13.55,-125.0,woman_with_keys_Person,the person (GLB/FBX with its clips; its origin at the feet)
+woman_with_keys,Body/Shape0,,26.45,0.83,13.55,0.0,woman_with_keys_Body_Shape0,"its collision while shown: a capsule 0.22 m in radius, 1.66 m tall, centred here"
+woman_with_keys,PersonLight,,25.467,1.6,12.862,0.0,woman_with_keys_PersonLight,"a light on the person only (energy 1.6, range 3 m, colour #dbf2ed, no shadow), on while shown"
+woman_with_keys,PersonLight2,,27.35,1.7,14.0,0.0,woman_with_keys_PersonLight2,"a light on the person only (energy 0.8, range 2.6 m, colour #dbf2ed, no shadow), on while shown"
+figure_behind_column,Person,figure_behind_column,25.59,0.0,11.0,-140.0,figure_behind_column_Person,the person (GLB/FBX with its clips; its origin at the feet)
+figure_behind_column,Body/Shape0,,25.59,0.875,11.0,0.0,figure_behind_column_Body_Shape0,"its collision while shown: a capsule 0.2 m in radius, 1.75 m tall, centred here"
+figure_behind_column,PersonLight,,24.949,1.65,10.233,0.0,figure_behind_column_PersonLight,"a light on the person only (energy 1.3, range 3 m, colour #dbf2ed, no shadow), on while shown"
+figure_behind_column,PersonLight2,,26.295,1.7,11.844,0.0,figure_behind_column_PersonLight2,"a light on the person only (energy 0.7, range 2.6 m, colour #dbf2ed, no shadow), on while shown"
+wet_tyre_tracks,Props/WetTyreTracks0,wet_tyre_tracks,13.1665,0.0,0.665,0.0,wet_tyre_tracks_Props_WetTyreTracks0,shown with the anomaly
+wet_tyre_tracks,Props/WetSeep1,wet_seep,14.0,0.0,8.38,0.0,wet_tyre_tracks_Props_WetSeep1,shown with the anomaly
+handprint_rear_window,Props/RearWindowDust0,rear_window_dust,4.3333,0.0,-4.72,0.0,handprint_rear_window_Props_RearWindowDust0,shown with the anomaly

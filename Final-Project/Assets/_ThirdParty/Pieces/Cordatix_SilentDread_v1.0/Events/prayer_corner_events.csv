@@ -1,0 +1,8 @@
+clip,frame,seconds,normalized_time,event
+Praying,30,1.0000,0.2500,creak
+Praying,60,2.0000,0.5000,whisper
+Praying,90,3.0000,0.7500,creak
+Still,60,2.0000,0.5000,breath
+Turned,60,2.0000,0.5000,breath
+StopPraying,30,1.0000,0.3846,creak
+StopPrayingHalf,30,1.0000,0.3846,creak

@@ -1,0 +1,140 @@
+{
+ "piece": "Hallway Wheelchair",
+ "fps": 30,
+ "clips": {
+  "Still": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true
+  },
+  "Turned": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true
+  },
+  "Closer": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true
+  },
+  "Roll": {
+   "frames": 79,
+   "seconds": 2.6,
+   "loop": false
+  }
+ },
+ "states": [
+  {
+   "name": "still",
+   "clip": "Still",
+   "hides_meshes": [],
+   "looks_at_player": false
+  },
+  {
+   "name": "turned",
+   "clip": "Turned",
+   "hides_meshes": [],
+   "looks_at_player": true,
+   "turns_only_unseen": true,
+   "look_limits_deg": {
+    "yaw": 180.0,
+    "down": 0.0,
+    "up": 0.0
+   }
+  },
+  {
+   "name": "closer",
+   "clip": "Closer",
+   "hides_meshes": [],
+   "looks_at_player": true,
+   "turns_only_unseen": true,
+   "look_limits_deg": {
+    "yaw": 180.0,
+    "down": 0.0,
+    "up": 0.0
+   }
+  },
+  {
+   "name": "rolling",
+   "clip": "Roll",
+   "hides_meshes": [],
+   "looks_at_player": true,
+   "turns_only_unseen": true,
+   "look_limits_deg": {
+    "yaw": 180.0,
+    "down": 0.0,
+    "up": 0.0
+   }
+  }
+ ],
+ "transitions": [],
+ "start": "still",
+ "triggers": [
+  {
+   "on": "enter",
+   "to": [
+    "turned"
+   ],
+   "when_in": [
+    "still"
+   ],
+   "delay_s": 3.0
+  },
+  {
+   "on": "unseen",
+   "to": [
+    "closer",
+    "rolling"
+   ],
+   "when_in": [
+    "turned",
+    "closer"
+   ]
+  }
+ ],
+ "unseen_delay_s": 0.75,
+ "approach_m": 1.2,
+ "look_at": {
+  "bones": [
+   [
+    "Turn",
+    1.0
+   ]
+  ],
+  "limits_deg": {
+   "yaw": 180.0,
+   "down": 0.0,
+   "up": 0.0
+  }
+ },
+ "clamp": {
+  "bones": [
+   "Step",
+   "Roll"
+  ],
+  "spin_bones": [
+   "WheelL",
+   "WheelR"
+  ],
+  "gap_m": 1.2,
+  "front_m": 0.54,
+  "moves_m_by_state": {
+   "still": {
+    "Step": 0.0,
+    "Roll": 0.0
+   },
+   "turned": {
+    "Step": 0.0,
+    "Roll": 0.0
+   },
+   "closer": {
+    "Step": 1.2,
+    "Roll": 0.0
+   },
+   "rolling": {
+    "Step": 1.2,
+    "Roll": 0.8
+   }
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "piece": "Whisper Cabinet",
+ "fps": 30,
+ "clips": {
+  "Closed": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true
+  },
+  "Ajar": {
+   "frames": 181,
+   "seconds": 6.0,
+   "loop": true
+  },
+  "Fingers": {
+   "frames": 241,
+   "seconds": 8.0,
+   "loop": true
+  },
+  "Open": {
+   "frames": 181,
+   "seconds": 6.0,
+   "loop": true
+  },
+  "OpenDoors": {
+   "frames": 91,
+   "seconds": 3.0,
+   "loop": false
+  }
+ },
+ "states": [
+  {
+   "name": "ajar",
+   "clip": "Ajar",
+   "hides_meshes": [
+    "Fingers",
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "fingers",
+   "clip": "Fingers",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "closed",
+   "clip": "Closed",
+   "hides_meshes": [
+    "Fingers"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "open",
+   "clip": "Open",
+   "hides_meshes": [
+    "Fingers",
+    "Trace"
+   ],
+   "looks_at_player": false
+  }
+ ],
+ "transitions": [
+  {
+   "clip": "OpenDoors",
+   "from": "closed",
+   "to": "open",
+   "exit_time": 0.0,
+   "exit_seconds": 0.0,
+   "may_start_anywhere_with_blend_seconds": 0.4
+  }
+ ],
+ "start": "ajar",
+ "triggers": [
+  {
+   "on": "enter",
+   "to": [
+    "fingers"
+   ],
+   "when_in": [
+    "ajar"
+   ],
+   "delay_s": 3.0,
+   "once": true
+  },
+  {
+   "on": "unseen",
+   "to": [
+    "closed"
+   ],
+   "when_in": [
+    "fingers"
+   ]
+  },
+  {
+   "on": "interact",
+   "to": [
+    "open"
+   ],
+   "when_in": [
+    "closed"
+   ]
+  }
+ ],
+ "unseen_delay_s": 0.75,
+ "approach_m": 1.2,
+ "look_at": null
+}

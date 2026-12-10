@@ -1,0 +1,125 @@
+{
+ "piece": "Curtain Figure",
+ "fps": 30,
+ "clips": {
+  "Standing": {
+   "frames": 181,
+   "seconds": 6.0,
+   "loop": true
+  },
+  "Closer": {
+   "frames": 181,
+   "seconds": 6.0,
+   "loop": true
+  },
+  "Gone": {
+   "frames": 181,
+   "seconds": 6.0,
+   "loop": true
+  },
+  "Open": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true
+  },
+  "OpenCurtains": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": false
+  }
+ },
+ "states": [
+  {
+   "name": "standing",
+   "clip": "Standing",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "closer",
+   "clip": "Closer",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "gone",
+   "clip": "Gone",
+   "hides_meshes": [
+    "Figure"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "open",
+   "clip": "Open",
+   "hides_meshes": [
+    "Figure",
+    "Trace"
+   ],
+   "looks_at_player": false
+  }
+ ],
+ "transitions": [
+  {
+   "clip": "OpenCurtains",
+   "from": "gone",
+   "to": "open",
+   "exit_time": 0.0,
+   "exit_seconds": 0.0,
+   "may_start_anywhere_with_blend_seconds": 0.4
+  }
+ ],
+ "start": "standing",
+ "triggers": [
+  {
+   "on": "unseen",
+   "to": [
+    "closer"
+   ],
+   "when_in": [
+    "standing"
+   ]
+  },
+  {
+   "on": "approach",
+   "to": [
+    "gone"
+   ],
+   "when_in": [
+    "standing",
+    "closer"
+   ]
+  },
+  {
+   "on": "interact",
+   "to": [
+    "open"
+   ]
+  }
+ ],
+ "unseen_delay_s": 0.75,
+ "approach_m": 1.5,
+ "look_at": null,
+ "lights": [
+  {
+   "name": "lamp",
+   "position_m": [
+    0.0,
+    1.5,
+    0.45
+   ],
+   "color": "#DBA359",
+   "range_m": 3.5,
+   "energy_by_state": {
+    "standing": 0.5,
+    "closer": 0.5,
+    "gone": 0.5,
+    "open": 0.65
+   }
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+person,clip,loop,frames,seconds,speed_m_s,travel_m,turn_deg,ends,events
+office_worker,Idle,yes,127,4.200,,,,,
+office_worker,IdleShift,yes,193,6.400,,,,,
+office_worker,IdleWait,yes,211,7.000,,,,,
+office_worker,LookAround,,103,3.400,,,,,
+office_worker,LookBehind,,79,2.600,,,,,
+office_worker,Walk,yes,30,0.967,1.121,,,,step@0.00(Left) step@0.47(Right)
+office_worker,Stroll,yes,73,2.400,0.735,,,,step@0.00(Left) step@0.60(Right) step@1.20(Left) step@1.80(Right)
+office_worker,Run,yes,22,0.700,2.757,,,,step@0.00(Left) step@0.33(Right)
+office_worker,Flee,yes,37,1.200,3.584,,,,step@0.00(Left) step@0.30(Right) step@0.60(Left) step@0.90(Right)
+office_worker,TurnLeft,,28,0.900,,,90,,step@0.47(Left) step@0.83(Right)
+office_worker,TurnRight,,28,0.900,,,-90,,step@0.47(Right) step@0.83(Left)
+office_worker,Talk,yes,145,4.800,,,,,voice@0.00
+office_worker,Listen,yes,157,5.200,,,,,
+office_worker,Nod,,34,1.100,,,,,
+office_worker,ShakeHead,,40,1.300,,,,,
+office_worker,Wave,,61,2.000,,,,,
+office_worker,Point,,52,1.700,,,,,
+office_worker,PhoneLook,yes,121,4.000,,,,,phone@0.00
+office_worker,PhoneCall,yes,151,5.000,,,,,phone@0.00 voice@0.00
+office_worker,SitDown,,55,1.800,,,,,sit@1.13 step@1.33(Left) step@1.50(Right)
+office_worker,Sit,yes,151,5.000,,,,,
+office_worker,SitPhone,yes,121,4.000,,,,,phone@0.00
+office_worker,SitType,yes,91,3.000,,,,,type@0.00 type@0.30 type@0.60 type@0.90 type@1.20 type@1.50 type@1.80 type@2.10 type@2.40 type@2.70
+office_worker,StandUp,,49,1.600,,,,,step@0.10(Right) step@0.20(Left) stand@1.60
+office_worker,CounterIdle,yes,151,5.000,,,,,
+office_worker,LeanWall,yes,181,6.000,,,,,
+office_worker,Startle,,40,1.300,,,,,gasp@0.10
+office_worker,Cower,yes,91,3.000,,,,,
+office_worker,BackAway,,49,1.600,-0.345,-0.551,,,step@0.53 step@0.93 step@1.30
+office_worker,Hit,,25,0.800,,,,,gasp@0.03
+office_worker,Fall,,61,2.000,,,,lying,fall@0.80 land@1.07
+office_worker,SitLean,yes,169,5.600,,,,,
+office_worker,SitTalk,yes,145,4.800,,,,,voice@0.00
+office_worker,PhoneWalk,yes,31,1.000,0.919,,,,phone@0.00 step@0.00(Left) step@0.50(Right)
+office_worker,Carry,yes,31,1.000,0.901,,,,box@0.00 step@0.00(Left) step@0.50(Right)
+office_worker,CarryIdle,yes,133,4.400,,,,,box@0.00
+young_man,Idle,yes,127,4.200,,,,,
+young_man,IdleShift,yes,193,6.400,,,,,
+young_man,IdleWait,yes,211,7.000,,,,,
+young_man,LookAround,,103,3.400,,,,,
+young_man,LookBehind,,79,2.600,,,,,
+young_man,Walk,yes,32,1.033,1.262,,,,step@0.00(Left) step@0.53(Right)
+young_man,Stroll,yes,77,2.533,0.827,,,,step@0.00(Left) step@0.63(Right) step@1.27(Left) step@1.90(Right)
+young_man,Run,yes,23,0.733,3.102,,,,step@0.00(Left) step@0.37(Right)
+young_man,Flee,yes,41,1.333,4.033,,,,step@0.00(Left) step@0.33(Right) step@0.67(Left) step@1.00(Right)
+young_man,TurnLeft,,28,0.900,,,90,,step@0.47(Left) step@0.83(Right)
+young_man,TurnRight,,28,0.900,,,-90,,step@0.47(Right) step@0.83(Left)
+young_man,Talk,yes,145,4.800,,,,,voice@0.00
+young_man,Listen,yes,157,5.200,,,,,
+young_man,Nod,,34,1.100,,,,,
+young_man,ShakeHead,,40,1.300,,,,,
+young_man,Wave,,61,2.000,,,,,
+young_man,Point,,52,1.700,,,,,
+young_man,PhoneLook,yes,121,4.000,,,,,phone@0.00
+young_man,PhoneCall,yes,151,5.000,,,,,phone@0.00 voice@0.00
+young_man,SitDown,,55,1.800,,,,,sit@1.13 step@1.33(Left) step@1.50(Right)
+young_man,Sit,yes,151,5.000,,,,,
+young_man,SitPhone,yes,121,4.000,,,,,phone@0.00
+young_man,SitType,yes,91,3.000,,,,,type@0.00 type@0.30 type@0.60 type@0.90 type@1.20 type@1.50 type@1.80 type@2.10 type@2.40 type@2.70
+young_man,StandUp,,49,1.600,,,,,step@0.10(Right) step@0.20(Left) stand@1.60
+young_man,CounterIdle,yes,151,5.000,,,,,
+young_man,LeanWall,yes,181,6.000,,,,,
+young_man,Startle,,40,1.300,,,,,gasp@0.10
+young_man,Cower,yes,91,3.000,,,,,
+young_man,BackAway,,49,1.600,-0.388,-0.620,,,step@0.53 step@0.93 step@1.30
+young_man,Hit,,25,0.800,,,,,gasp@0.03
+young_man,Fall,,61,2.000,,,,lying,fall@0.80 land@1.07
+young_man,SitLean,yes,169,5.600,,,,,
+young_man,SitTalk,yes,145,4.800,,,,,voice@0.00
+young_man,PhoneWalk,yes,33,1.067,1.034,,,,phone@0.00 step@0.00(Left) step@0.53(Right)
+young_man,Carry,yes,33,1.067,1.013,,,,box@0.00 step@0.00(Left) step@0.53(Right)
+young_man,CarryIdle,yes,133,4.400,,,,,box@0.00

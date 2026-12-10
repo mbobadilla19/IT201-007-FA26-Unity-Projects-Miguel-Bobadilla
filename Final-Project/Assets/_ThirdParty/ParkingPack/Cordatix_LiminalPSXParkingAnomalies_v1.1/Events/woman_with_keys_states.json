@@ -1,0 +1,21 @@
+{
+ "piece": "Woman with Keys",
+ "fps": 30,
+ "clips": {
+  "Standing": {
+   "frames": 163,
+   "seconds": 5.4,
+   "loop": true
+  }
+ },
+ "states": [
+  {
+   "name": "standing",
+   "clip": "Standing",
+   "hides_meshes": [],
+   "looks_at_player": false
+  }
+ ],
+ "transitions": [],
+ "start": "standing"
+}

@@ -1,0 +1,11 @@
+asset,creator,source,license,notes
+Dialog vocal samples,MirceaKitsune,https://opengameart.org/node/75680,CC0 1.0,Original whisper_1 male_deep_1 and demon_1 samples; playback pitch and volume can be adjusted in game
+Key Collection for Unity,Renderwahn (models) and leftshoe18 (Unity setup),https://opengameart.org/content/key-collection-for-unity,CC0 1.0,Key2 selected for the house key pickup
+excited horror sound,remaxim,https://opengameart.org/content/excited-horror-sound,CC0 1.0,Original HallwayScare.wav retained; HallwayScare_Normalized.wav is a volume-normalized copy at 85 percent peak
+
+Dog barking mono,Brandon Morris (submitted by HaelDB),https://opengameart.org/content/dog-barking-mono,CC0 1.0,Imported original mono recording as DogBark.wav for the guide ally
+Mobile Power Ups Free Vol.1,VisCircle,https://assetstore.unity.com/packages/3d/props/mobile-power-ups-free-vol-1-36106,Standard Unity Asset Store EULA,Battery model; materials converted to URP
+Stylized flashlight,M_o_R_o_Z_k_O,https://assetstore.unity.com/packages/3d/props/tools/stylized-flashlight-236631,Standard Unity Asset Store EULA,Flashlight model
+Horror Hit Soundpack 1,psychhead_,https://opengameart.org/content/horror-hit-soundpack-1,CC0 1.0,Mid 1 High 1 and Bassy 1 imported unchanged and renamed BathroomHit variants
+Horror scream1,Vinrax,https://opengameart.org/content/horror-scream1,CC0 1.0,Original scream_horror1_0.mp3 renamed BathroomScream.mp3; unchanged audio
+BathroomScare Short (edited Horror scream1),Vinrax,https://opengameart.org/content/horror-scream1,CC0 1.0,1.2 second excerpt from BathroomScream; normalized to 90 percent peak with edge fades; original retained

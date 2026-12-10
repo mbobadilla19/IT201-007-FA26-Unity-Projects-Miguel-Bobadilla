@@ -1,0 +1,8 @@
+clip,frame,seconds,normalized_time,event
+Turning,0,0.0000,0.0000,toy
+Reaching,0,0.0000,0.0000,toy
+Leaning,0,0.0000,0.0000,toy
+StopReach,69,2.3000,0.7667,sting
+StopReachB,69,2.3000,0.7667,sting
+StopLean,69,2.3000,0.7667,sting
+StopLeanB,69,2.3000,0.7667,sting

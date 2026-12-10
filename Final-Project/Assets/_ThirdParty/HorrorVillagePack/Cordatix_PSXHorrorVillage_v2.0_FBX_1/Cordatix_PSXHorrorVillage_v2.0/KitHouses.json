@@ -1,0 +1,3637 @@
+{
+ "about": "Cordatix PSX Horror Village's ready houses (res://cordatix/psx_horror_village/houses/), furnished by this pack: each house's furnishing, its storey and its scene on each side. Every prop's place is in the house's own space (its origin the middle of its footprint on the ground, its front door facing +Z), y over the storey's base: the same origin as the village kit's GLB/ready/<house>.glb.",
+ "houses": {
+  "abandoned": [
+   {
+    "setup": "kit_abandoned",
+    "title": "The small rendered house, furnished",
+    "storey": 0,
+    "scenes": {
+     "lived": "res://cordatix/psx_horror_village_props/setups/kit_abandoned__lived.tscn",
+     "abandoned": "res://cordatix/psx_horror_village_props/setups/kit_abandoned__abandoned.tscn"
+    },
+    "props": {
+     "lived": [
+      {
+       "variant": "pot_enamel",
+       "pos": [
+        1.16,
+        0.87,
+        -1.417
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "dresser_kitchen",
+       "pos": [
+        -1.416,
+        0.02,
+        -1.447
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "jars_preserves",
+       "pos": [
+        -1.416,
+        0.92,
+        -1.387
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "table_kitchen",
+       "pos": [
+        -0.1,
+        0.02,
+        0.05
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "place_setting",
+       "pos": [
+        -0.1,
+        0.781,
+        -0.1
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_kitchen",
+       "pos": [
+        -0.1,
+        0.02,
+        -0.62
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "chair_kitchen",
+       "pos": [
+        0.72,
+        0.02,
+        0.05
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "chest_drawers",
+       "pos": [
+        -2.467,
+        0.02,
+        -1.0
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "washstand",
+       "pos": [
+        -2.492,
+        0.02,
+        0.0131
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "log_basket",
+       "pos": [
+        2.5127,
+        0.02,
+        -0.95
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "washtub",
+       "pos": [
+        -1.9,
+        0.02,
+        1.1
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "newspapers",
+       "pos": [
+        1.6,
+        0.02,
+        0.9
+       ],
+       "rot": 20.0
+      },
+      {
+       "variant": "range_kitchen__lit",
+       "pos": [
+        1.45,
+        0.02,
+        -1.397
+       ],
+       "rot": 0.0
+      }
+     ],
+     "abandoned": [
+      {
+       "variant": "pot_enamel__abandoned",
+       "pos": [
+        1.16,
+        0.87,
+        -1.417
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "dresser_kitchen__closed_abandoned",
+       "pos": [
+        -1.416,
+        0.02,
+        -1.447
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "jars_preserves__abandoned",
+       "pos": [
+        -1.416,
+        0.92,
+        -1.387
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "table_kitchen__abandoned",
+       "pos": [
+        -0.1,
+        0.02,
+        0.05
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "place_setting__abandoned",
+       "pos": [
+        -0.1,
+        0.781,
+        -0.1
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_kitchen__abandoned",
+       "pos": [
+        -0.1,
+        0.02,
+        -0.62
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "chair_kitchen__abandoned",
+       "pos": [
+        0.72,
+        0.02,
+        0.05
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "chest_drawers__closed_abandoned",
+       "pos": [
+        -2.467,
+        0.02,
+        -1.0
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "washstand__abandoned",
+       "pos": [
+        -2.492,
+        0.02,
+        0.0131
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "log_basket__abandoned",
+       "pos": [
+        2.5127,
+        0.02,
+        -0.95
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "washtub__abandoned",
+       "pos": [
+        -1.9,
+        0.02,
+        1.1
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "newspapers__abandoned",
+       "pos": [
+        1.6,
+        0.02,
+        0.9
+       ],
+       "rot": 20.0
+      },
+      {
+       "variant": "range_kitchen__cold_abandoned",
+       "pos": [
+        1.45,
+        0.02,
+        -1.397
+       ],
+       "rot": 0.0
+      }
+     ]
+    }
+   }
+  ],
+  "barn": [
+   {
+    "setup": "kit_barn",
+    "title": "The barn's ground floor, furnished",
+    "storey": 0,
+    "scenes": {
+     "lived": "res://cordatix/psx_horror_village_props/setups/kit_barn__lived.tscn",
+     "abandoned": "res://cordatix/psx_horror_village_props/setups/kit_barn__abandoned.tscn"
+    },
+    "props": {
+     "lived": [
+      {
+       "variant": "handcart",
+       "pos": [
+        -3.117,
+        0.02,
+        1.2
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "tool_rack",
+       "pos": [
+        3.699,
+        0.27,
+        1.85
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "wheelbarrow",
+       "pos": [
+        2.4,
+        0.02,
+        0.35
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "sawhorse",
+       "pos": [
+        -0.6,
+        0.02,
+        -0.6
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "milk_churn",
+       "pos": [
+        -2.05,
+        0.02,
+        -1.05
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "milk_churn",
+       "pos": [
+        -2.05,
+        0.02,
+        -0.3
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "chicken_coop",
+       "pos": [
+        3.217,
+        0.02,
+        -1.855
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "rake_hay",
+       "pos": [
+        0.2,
+        0.02,
+        0.55
+       ],
+       "rot": 5.0
+      },
+      {
+       "variant": "pitchfork",
+       "pos": [
+        1.0,
+        0.02,
+        -0.75
+       ],
+       "rot": -10.0
+      },
+      {
+       "variant": "bolt_cutters",
+       "pos": [
+        3.15,
+        0.02,
+        2.2
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "lamp_ceiling__lit",
+       "pos": [
+        0.0,
+        3.02,
+        0.0
+       ],
+       "rot": 0.0
+      }
+     ],
+     "abandoned": [
+      {
+       "variant": "handcart__empty_abandoned",
+       "pos": [
+        -3.117,
+        0.02,
+        1.2
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "tool_rack__abandoned",
+       "pos": [
+        3.699,
+        0.27,
+        1.85
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "wheelbarrow__abandoned",
+       "pos": [
+        2.4,
+        0.02,
+        0.35
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "sawhorse__abandoned",
+       "pos": [
+        -0.6,
+        0.02,
+        -0.6
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "milk_churn__abandoned",
+       "pos": [
+        -2.05,
+        0.02,
+        -1.05
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "milk_churn__abandoned",
+       "pos": [
+        -2.05,
+        0.02,
+        -0.3
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "chicken_coop__closed_abandoned",
+       "pos": [
+        3.217,
+        0.02,
+        -1.855
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "rake_hay__abandoned",
+       "pos": [
+        0.2,
+        0.02,
+        0.55
+       ],
+       "rot": 5.0
+      },
+      {
+       "variant": "pitchfork__abandoned",
+       "pos": [
+        1.0,
+        0.02,
+        -0.75
+       ],
+       "rot": -10.0
+      },
+      {
+       "variant": "bolt_cutters__abandoned",
+       "pos": [
+        3.15,
+        0.02,
+        2.2
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "lamp_ceiling__off_abandoned",
+       "pos": [
+        0.0,
+        3.02,
+        0.0
+       ],
+       "rot": 0.0
+      }
+     ]
+    }
+   }
+  ],
+  "cottage": [
+   {
+    "setup": "kit_cottage",
+    "title": "The stone cottage, furnished",
+    "storey": 0,
+    "scenes": {
+     "lived": "res://cordatix/psx_horror_village_props/setups/kit_cottage__lived.tscn",
+     "abandoned": "res://cordatix/psx_horror_village_props/setups/kit_cottage__abandoned.tscn"
+    },
+    "props": {
+     "lived": [
+      {
+       "variant": "dresser_kitchen",
+       "pos": [
+        -1.766,
+        0.02,
+        -2.447
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "coffee_grinder",
+       "pos": [
+        -1.516,
+        0.92,
+        -2.367
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "jars_preserves",
+       "pos": [
+        -1.966,
+        0.92,
+        -2.387
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "kettle",
+       "pos": [
+        1.82,
+        0.87,
+        -2.417
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "sink_kitchen",
+       "pos": [
+        2.422,
+        0.02,
+        -1.45
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "bread_bin",
+       "pos": [
+        2.422,
+        0.88,
+        -1.175
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "log_basket",
+       "pos": [
+        -2.5127,
+        0.02,
+        -1.45
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "table_kitchen",
+       "pos": [
+        0.7,
+        0.02,
+        -0.35
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "place_setting",
+       "pos": [
+        0.7,
+        0.781,
+        -0.5
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "bread_loaf",
+       "pos": [
+        0.95,
+        0.78,
+        -0.2
+       ],
+       "rot": 25.0
+      },
+      {
+       "variant": "chair_kitchen",
+       "pos": [
+        0.7,
+        0.02,
+        -1.05
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "chair_kitchen",
+       "pos": [
+        -0.12,
+        0.02,
+        -0.35
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "stool",
+       "pos": [
+        1.55,
+        0.02,
+        -0.3
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "cellar_hatch",
+       "pos": [
+        -0.55,
+        0.02,
+        -1.25
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "armchair",
+       "pos": [
+        -1.0,
+        0.02,
+        1.3
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "newspapers",
+       "pos": [
+        -1.9,
+        0.02,
+        2.15
+       ],
+       "rot": 15.0
+      },
+      {
+       "variant": "wardrobe",
+       "pos": [
+        2.407,
+        0.02,
+        1.6
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "bucket_enamel",
+       "pos": [
+        1.9,
+        0.02,
+        0.75
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "range_kitchen__lit",
+       "pos": [
+        1.6,
+        0.02,
+        -2.397
+       ],
+       "rot": 0.0
+      }
+     ],
+     "abandoned": [
+      {
+       "variant": "dresser_kitchen__closed_abandoned",
+       "pos": [
+        -1.766,
+        0.02,
+        -2.447
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "coffee_grinder__abandoned",
+       "pos": [
+        -1.516,
+        0.92,
+        -2.367
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "jars_preserves__abandoned",
+       "pos": [
+        -1.966,
+        0.92,
+        -2.387
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "kettle__abandoned",
+       "pos": [
+        1.82,
+        0.87,
+        -2.417
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "sink_kitchen__abandoned",
+       "pos": [
+        2.422,
+        0.02,
+        -1.45
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "bread_bin__closed_abandoned",
+       "pos": [
+        2.422,
+        0.88,
+        -1.175
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "log_basket__abandoned",
+       "pos": [
+        -2.5127,
+        0.02,
+        -1.45
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "table_kitchen__abandoned",
+       "pos": [
+        0.7,
+        0.02,
+        -0.35
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "place_setting__abandoned",
+       "pos": [
+        0.7,
+        0.781,
+        -0.5
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "bread_loaf__abandoned",
+       "pos": [
+        0.95,
+        0.78,
+        -0.2
+       ],
+       "rot": 25.0
+      },
+      {
+       "variant": "chair_kitchen__abandoned",
+       "pos": [
+        0.7,
+        0.02,
+        -1.05
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "chair_kitchen__abandoned",
+       "pos": [
+        -0.12,
+        0.02,
+        -0.35
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "stool__abandoned",
+       "pos": [
+        1.55,
+        0.02,
+        -0.3
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "cellar_hatch__locked_abandoned",
+       "pos": [
+        -0.55,
+        0.02,
+        -1.25
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "armchair__abandoned",
+       "pos": [
+        -1.0,
+        0.02,
+        1.3
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "newspapers__abandoned",
+       "pos": [
+        -1.9,
+        0.02,
+        2.15
+       ],
+       "rot": 15.0
+      },
+      {
+       "variant": "wardrobe__closed_abandoned",
+       "pos": [
+        2.407,
+        0.02,
+        1.6
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "bucket_enamel__abandoned",
+       "pos": [
+        1.9,
+        0.02,
+        0.75
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "range_kitchen__cold_abandoned",
+       "pos": [
+        1.6,
+        0.02,
+        -2.397
+       ],
+       "rot": 0.0
+      }
+     ]
+    }
+   }
+  ],
+  "grocery": [
+   {
+    "setup": "kit_grocery",
+    "title": "The grocery's shop floor, furnished",
+    "storey": 0,
+    "scenes": {
+     "lived": "res://cordatix/psx_horror_village_props/setups/kit_grocery__lived.tscn",
+     "abandoned": "res://cordatix/psx_horror_village_props/setups/kit_grocery__abandoned.tscn"
+    },
+    "props": {
+     "lived": [
+      {
+       "variant": "shop_counter",
+       "pos": [
+        -1.45,
+        0.02,
+        0.25
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "cash_register",
+       "pos": [
+        -2.07,
+        0.97,
+        0.25
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "sweets_jar",
+       "pos": [
+        -1.4,
+        0.97,
+        0.33
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "scale_counter",
+       "pos": [
+        -0.85,
+        0.97,
+        0.25
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "honey_jar",
+       "pos": [
+        -1.7,
+        0.97,
+        0.33
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "sausage_ring",
+       "pos": [
+        -1.18,
+        0.97,
+        0.31
+       ],
+       "rot": 30.0
+      },
+      {
+       "variant": "bread_rack",
+       "pos": [
+        -3.472,
+        0.02,
+        1.75
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "price_board",
+       "pos": [
+        -3.699,
+        1.75,
+        1.75
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "bottle_milk",
+       "pos": [
+        -2.4,
+        0.97,
+        0.3
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "sacks_paper",
+       "pos": [
+        0.751,
+        0.02,
+        2.3661
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "crate_bottles",
+       "pos": [
+        1.55,
+        0.02,
+        2.35
+       ],
+       "rot": -8.0
+      },
+      {
+       "variant": "sacks_paper",
+       "pos": [
+        3.3661,
+        0.02,
+        1.749
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "flour_bag",
+       "pos": [
+        2.65,
+        0.02,
+        1.05
+       ],
+       "rot": 20.0
+      },
+      {
+       "variant": "crate_bottles",
+       "pos": [
+        2.6,
+        0.02,
+        -0.8
+       ],
+       "rot": 10.0
+      },
+      {
+       "variant": "freezer_chest__on",
+       "pos": [
+        -3.372,
+        0.02,
+        -0.05
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "lamp_ceiling__lit",
+       "pos": [
+        -1.0,
+        3.02,
+        1.0
+       ],
+       "rot": 0.0
+      }
+     ],
+     "abandoned": [
+      {
+       "variant": "shop_counter__abandoned",
+       "pos": [
+        -1.45,
+        0.02,
+        0.25
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "cash_register__closed_abandoned",
+       "pos": [
+        -2.07,
+        0.97,
+        0.25
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "sweets_jar__abandoned",
+       "pos": [
+        -1.4,
+        0.97,
+        0.33
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "scale_counter__abandoned",
+       "pos": [
+        -0.85,
+        0.97,
+        0.25
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "honey_jar__abandoned",
+       "pos": [
+        -1.7,
+        0.97,
+        0.33
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "sausage_ring__abandoned",
+       "pos": [
+        -1.18,
+        0.97,
+        0.31
+       ],
+       "rot": 30.0
+      },
+      {
+       "variant": "bread_rack__abandoned",
+       "pos": [
+        -3.472,
+        0.02,
+        1.75
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "price_board__abandoned",
+       "pos": [
+        -3.699,
+        1.75,
+        1.75
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "bottle_milk__abandoned",
+       "pos": [
+        -2.4,
+        0.97,
+        0.3
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "sacks_paper__abandoned",
+       "pos": [
+        0.751,
+        0.02,
+        2.3661
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "crate_bottles__abandoned",
+       "pos": [
+        1.55,
+        0.02,
+        2.35
+       ],
+       "rot": -8.0
+      },
+      {
+       "variant": "sacks_paper__abandoned",
+       "pos": [
+        3.3661,
+        0.02,
+        1.749
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "flour_bag__abandoned",
+       "pos": [
+        2.65,
+        0.02,
+        1.05
+       ],
+       "rot": 20.0
+      },
+      {
+       "variant": "crate_bottles__abandoned",
+       "pos": [
+        2.6,
+        0.02,
+        -0.8
+       ],
+       "rot": 10.0
+      },
+      {
+       "variant": "freezer_chest__off_abandoned",
+       "pos": [
+        -3.372,
+        0.02,
+        -0.05
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "lamp_ceiling__off_abandoned",
+       "pos": [
+        -1.0,
+        3.02,
+        1.0
+       ],
+       "rot": 0.0
+      }
+     ]
+    }
+   }
+  ],
+  "hall": [
+   {
+    "setup": "kit_hall",
+    "title": "The village hall, furnished",
+    "storey": 0,
+    "scenes": {
+     "lived": "res://cordatix/psx_horror_village_props/setups/kit_hall__lived.tscn",
+     "abandoned": "res://cordatix/psx_horror_village_props/setups/kit_hall__abandoned.tscn"
+    },
+    "props": {
+     "lived": [
+      {
+       "variant": "table_trestle",
+       "pos": [
+        -0.2,
+        0.02,
+        -1.2
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "lectern",
+       "pos": [
+        1.75,
+        0.02,
+        -1.3
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "honour_board",
+       "pos": [
+        0.0,
+        1.55,
+        -3.699
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "piano_upright",
+       "pos": [
+        -2.3483,
+        0.02,
+        -2.55
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "radio_desk",
+       "pos": [
+        -5.3521,
+        0.02,
+        -2.4
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "chair_stack",
+       "pos": [
+        -4.8162,
+        0.02,
+        3.0
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "stove_hall",
+       "pos": [
+        5.4497,
+        0.02,
+        3.0
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "coat_hooks",
+       "pos": [
+        5.699,
+        0.95,
+        -2.6
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "clock_wall",
+       "pos": [
+        5.699,
+        1.8,
+        2.2
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "table_kitchen",
+       "pos": [
+        3.5,
+        0.02,
+        2.55
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "kettle",
+       "pos": [
+        3.25,
+        0.78,
+        2.5
+       ],
+       "rot": 30.0
+      },
+      {
+       "variant": "glasses_tray",
+       "pos": [
+        3.75,
+        0.78,
+        2.55
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "meeting_papers",
+       "pos": [
+        -0.6,
+        0.78,
+        -1.2
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "chair_folding",
+       "pos": [
+        -1.875,
+        0.02,
+        0.1
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_folding",
+       "pos": [
+        -1.125,
+        0.02,
+        0.1
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_folding",
+       "pos": [
+        -0.375,
+        0.02,
+        0.1
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_folding",
+       "pos": [
+        0.375,
+        0.02,
+        0.1
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_folding",
+       "pos": [
+        1.125,
+        0.02,
+        0.1
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_folding",
+       "pos": [
+        1.875,
+        0.02,
+        0.1
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_folding",
+       "pos": [
+        -1.875,
+        0.02,
+        1.0
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_folding",
+       "pos": [
+        -1.125,
+        0.02,
+        1.0
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_folding",
+       "pos": [
+        -0.375,
+        0.02,
+        1.0
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_folding",
+       "pos": [
+        0.375,
+        0.02,
+        1.0
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_folding",
+       "pos": [
+        1.125,
+        0.02,
+        1.0
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_folding",
+       "pos": [
+        1.875,
+        0.02,
+        1.0
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_folding",
+       "pos": [
+        -1.875,
+        0.02,
+        1.9
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_folding",
+       "pos": [
+        -1.125,
+        0.02,
+        1.9
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_folding",
+       "pos": [
+        -0.375,
+        0.02,
+        1.9
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_folding",
+       "pos": [
+        0.375,
+        0.02,
+        1.9
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_folding",
+       "pos": [
+        1.125,
+        0.02,
+        1.9
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "chair_folding",
+       "pos": [
+        1.875,
+        0.02,
+        1.9
+       ],
+       "rot": 180.0
+      }
+     ],
+     "abandoned": [
+      {
+       "variant": "table_trestle__abandoned",
+       "pos": [
+        -0.2,
+        0.02,
+        -1.2
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "lectern__abandoned",
+       "pos": [
+        1.75,
+        0.02,
+        -1.3
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "honour_board__abandoned",
+       "pos": [
+        0.0,
+        1.55,
+        -3.699
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "piano_upright__abandoned",
+       "pos": [
+        -2.3483,
+        0.02,
+        -2.55
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "radio_desk__abandoned",
+       "pos": [
+        -5.3521,
+        0.02,
+        -2.4
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "chair_stack__abandoned",
+       "pos": [
+        -4.8162,
+        0.02,
+        3.0
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "stove_hall__abandoned",
+       "pos": [
+        5.4497,
+        0.02,
+        3.0
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "coat_hooks__abandoned",
+       "pos": [
+        5.699,
+        0.95,
+        -2.6
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "clock_wall__abandoned",
+       "pos": [
+        5.699,
+        1.8,
+        2.2
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "table_kitchen__abandoned",
+       "pos": [
+        3.5,
+        0.02,
+        2.55
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "kettle__abandoned",
+       "pos": [
+        3.25,
+        0.78,
+        2.5
+       ],
+       "rot": 30.0
+      },
+      {
+       "variant": "glasses_tray__abandoned",
+       "pos": [
+        3.75,
+        0.78,
+        2.55
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "meeting_papers__abandoned",
+       "pos": [
+        0.1,
+        0.02,
+        -0.45
+       ],
+       "rot": 160.0
+      },
+      {
+       "variant": "chair_folding__abandoned",
+       "pos": [
+        -1.925,
+        0.02,
+        0.13
+       ],
+       "rot": 169.0
+      },
+      {
+       "variant": "chair_folding__abandoned",
+       "pos": [
+        -0.425,
+        0.02,
+        0.13
+       ],
+       "rot": 192.0
+      },
+      {
+       "variant": "chair_folding__abandoned",
+       "pos": [
+        1.075,
+        0.02,
+        0.07
+       ],
+       "rot": 189.0
+      },
+      {
+       "variant": "chair_folding__abandoned",
+       "pos": [
+        -1.065,
+        0.02,
+        1.03
+       ],
+       "rot": 187.0
+      },
+      {
+       "variant": "chair_folding__abandoned",
+       "pos": [
+        0.435,
+        0.02,
+        0.97
+       ],
+       "rot": 174.0
+      },
+      {
+       "variant": "chair_folding__abandoned",
+       "pos": [
+        1.935,
+        0.02,
+        0.97
+       ],
+       "rot": 168.0
+      },
+      {
+       "variant": "chair_folding__abandoned",
+       "pos": [
+        -1.925,
+        0.02,
+        1.71
+       ],
+       "rot": 169.0
+      },
+      {
+       "variant": "chair_folding__abandoned",
+       "pos": [
+        -0.425,
+        0.02,
+        1.71
+       ],
+       "rot": 192.0
+      },
+      {
+       "variant": "chair_folding__abandoned",
+       "pos": [
+        1.075,
+        0.02,
+        1.65
+       ],
+       "rot": 189.0
+      }
+     ]
+    }
+   }
+  ],
+  "house_balcony": [
+   {
+    "setup": "kit_house_balcony",
+    "title": "The balcony house's ground floor, furnished",
+    "storey": 0,
+    "scenes": {
+     "lived": "res://cordatix/psx_horror_village_props/setups/kit_house_balcony__lived.tscn",
+     "abandoned": "res://cordatix/psx_horror_village_props/setups/kit_house_balcony__abandoned.tscn"
+    },
+    "props": {
+     "lived": [
+      {
+       "variant": "pot_enamel",
+       "pos": [
+        -3.377,
+        0.87,
+        -0.755
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "dresser_kitchen",
+       "pos": [
+        -3.447,
+        0.02,
+        1.666
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "coffee_grinder",
+       "pos": [
+        -3.527,
+        2.02,
+        1.666
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "sink_kitchen",
+       "pos": [
+        -0.308,
+        0.02,
+        1.05
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "bread_bin",
+       "pos": [
+        -0.308,
+        0.88,
+        1.325
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "table_kitchen",
+       "pos": [
+        -1.95,
+        0.02,
+        0.5
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "place_setting",
+       "pos": [
+        -1.8,
+        0.781,
+        0.5
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "bread_loaf",
+       "pos": [
+        -2.05,
+        0.78,
+        0.25
+       ],
+       "rot": 25.0
+      },
+      {
+       "variant": "chair_kitchen",
+       "pos": [
+        -2.6,
+        0.02,
+        0.5
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "chair_kitchen",
+       "pos": [
+        -1.3,
+        0.02,
+        0.5
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "bucket_enamel",
+       "pos": [
+        -3.35,
+        0.02,
+        0.75
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "sofa",
+       "pos": [
+        1.3003,
+        0.02,
+        2.1615
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "coffee_table",
+       "pos": [
+        1.6,
+        0.02,
+        1.0
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "armchair",
+       "pos": [
+        1.85,
+        0.02,
+        -0.3
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "tv_table",
+       "pos": [
+        3.487,
+        0.02,
+        -1.6
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "radio_cassette",
+       "pos": [
+        3.487,
+        0.57,
+        -1.6
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "clock_wall",
+       "pos": [
+        3.699,
+        1.45,
+        -1.85
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "plant_pot",
+       "pos": [
+        3.35,
+        0.02,
+        2.35
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "range_kitchen__lit",
+       "pos": [
+        -3.397,
+        0.02,
+        -1.005
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "lamp_ceiling__lit",
+       "pos": [
+        -1.95,
+        3.02,
+        0.5
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "lamp_ceiling__lit",
+       "pos": [
+        1.85,
+        3.02,
+        1.0
+       ],
+       "rot": 0.0
+      }
+     ],
+     "abandoned": [
+      {
+       "variant": "pot_enamel__abandoned",
+       "pos": [
+        -3.377,
+        0.87,
+        -0.755
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "dresser_kitchen__closed_abandoned",
+       "pos": [
+        -3.447,
+        0.02,
+        1.666
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "coffee_grinder__abandoned",
+       "pos": [
+        -3.527,
+        2.02,
+        1.666
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "sink_kitchen__abandoned",
+       "pos": [
+        -0.308,
+        0.02,
+        1.05
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "bread_bin__closed_abandoned",
+       "pos": [
+        -0.308,
+        0.88,
+        1.325
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "table_kitchen__abandoned",
+       "pos": [
+        -1.95,
+        0.02,
+        0.5
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "place_setting__abandoned",
+       "pos": [
+        -1.8,
+        0.781,
+        0.5
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "bread_loaf__abandoned",
+       "pos": [
+        -2.05,
+        0.78,
+        0.25
+       ],
+       "rot": 25.0
+      },
+      {
+       "variant": "chair_kitchen__abandoned",
+       "pos": [
+        -2.6,
+        0.02,
+        0.5
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "chair_kitchen__abandoned",
+       "pos": [
+        -1.3,
+        0.02,
+        0.5
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "bucket_enamel__abandoned",
+       "pos": [
+        -3.35,
+        0.02,
+        0.75
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "sofa__abandoned",
+       "pos": [
+        1.3003,
+        0.02,
+        2.1615
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "coffee_table__abandoned",
+       "pos": [
+        1.6,
+        0.02,
+        1.0
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "armchair__abandoned",
+       "pos": [
+        1.85,
+        0.02,
+        -0.3
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "tv_table__abandoned",
+       "pos": [
+        3.487,
+        0.02,
+        -1.6
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "radio_cassette__off_abandoned",
+       "pos": [
+        3.487,
+        0.57,
+        -1.6
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "clock_wall__abandoned",
+       "pos": [
+        3.699,
+        1.45,
+        -1.85
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "plant_pot__abandoned",
+       "pos": [
+        3.35,
+        0.02,
+        2.35
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "range_kitchen__cold_abandoned",
+       "pos": [
+        -3.397,
+        0.02,
+        -1.005
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "lamp_ceiling__off_abandoned",
+       "pos": [
+        -1.95,
+        3.02,
+        0.5
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "lamp_ceiling__off_abandoned",
+       "pos": [
+        1.85,
+        3.02,
+        1.0
+       ],
+       "rot": 0.0
+      }
+     ]
+    }
+   }
+  ],
+  "house_render": [
+   {
+    "setup": "kit_house_render",
+    "title": "The rendered house's ground floor, furnished",
+    "storey": 0,
+    "scenes": {
+     "lived": "res://cordatix/psx_horror_village_props/setups/kit_house_render__lived.tscn",
+     "abandoned": "res://cordatix/psx_horror_village_props/setups/kit_house_render__abandoned.tscn"
+    },
+    "props": {
+     "lived": [
+      {
+       "variant": "armchair",
+       "pos": [
+        -1.5,
+        0.02,
+        -0.2
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "coffee_table",
+       "pos": [
+        -1.6,
+        0.02,
+        0.75
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "tv_table",
+       "pos": [
+        -3.487,
+        0.02,
+        1.95
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "tv_portable__on",
+       "pos": [
+        -3.487,
+        0.57,
+        1.95
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "clock_wall",
+       "pos": [
+        -3.699,
+        1.45,
+        -1.85
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "sewing_machine",
+       "pos": [
+        -0.258,
+        0.02,
+        1.15
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "kettle",
+       "pos": [
+        3.377,
+        0.87,
+        -1.58
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "dresser_kitchen",
+       "pos": [
+        3.447,
+        0.02,
+        1.634
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "jars_preserves",
+       "pos": [
+        3.507,
+        2.02,
+        1.634
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "sink_kitchen",
+       "pos": [
+        0.378,
+        0.02,
+        1.6
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "bread_bin",
+       "pos": [
+        0.378,
+        0.88,
+        1.325
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "table_kitchen",
+       "pos": [
+        1.9,
+        0.02,
+        0.75
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "place_setting",
+       "pos": [
+        1.75,
+        0.781,
+        0.75
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "jar_preserves",
+       "pos": [
+        2.05,
+        0.78,
+        0.45
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "chair_kitchen",
+       "pos": [
+        2.55,
+        0.02,
+        0.75
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "chair_kitchen",
+       "pos": [
+        1.25,
+        0.02,
+        0.75
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "lamp_ceiling__lit",
+       "pos": [
+        -1.75,
+        3.02,
+        0.95
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "range_kitchen__lit",
+       "pos": [
+        3.397,
+        0.02,
+        -1.8
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "lamp_ceiling__lit",
+       "pos": [
+        1.9,
+        3.02,
+        0.75
+       ],
+       "rot": 0.0
+      }
+     ],
+     "abandoned": [
+      {
+       "variant": "armchair__abandoned",
+       "pos": [
+        -1.5,
+        0.02,
+        -0.2
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "coffee_table__abandoned",
+       "pos": [
+        -1.6,
+        0.02,
+        0.75
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "tv_table__abandoned",
+       "pos": [
+        -3.487,
+        0.02,
+        1.95
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "tv_portable__on_abandoned",
+       "pos": [
+        -3.487,
+        0.57,
+        1.95
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "clock_wall__abandoned",
+       "pos": [
+        -3.699,
+        1.45,
+        -1.85
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "sewing_machine__abandoned",
+       "pos": [
+        -0.258,
+        0.02,
+        1.15
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "kettle__abandoned",
+       "pos": [
+        3.377,
+        0.87,
+        -1.58
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "dresser_kitchen__closed_abandoned",
+       "pos": [
+        3.447,
+        0.02,
+        1.634
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "jars_preserves__abandoned",
+       "pos": [
+        3.507,
+        2.02,
+        1.634
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "sink_kitchen__abandoned",
+       "pos": [
+        0.378,
+        0.02,
+        1.6
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "bread_bin__closed_abandoned",
+       "pos": [
+        0.378,
+        0.88,
+        1.325
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "table_kitchen__abandoned",
+       "pos": [
+        1.9,
+        0.02,
+        0.75
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "place_setting__abandoned",
+       "pos": [
+        1.75,
+        0.781,
+        0.75
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "jar_preserves__abandoned",
+       "pos": [
+        2.05,
+        0.78,
+        0.45
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "chair_kitchen__abandoned",
+       "pos": [
+        2.55,
+        0.02,
+        0.75
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "chair_kitchen__abandoned",
+       "pos": [
+        1.25,
+        0.02,
+        0.75
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "lamp_ceiling__off_abandoned",
+       "pos": [
+        -1.75,
+        3.02,
+        0.95
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "range_kitchen__cold_abandoned",
+       "pos": [
+        3.397,
+        0.02,
+        -1.8
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "lamp_ceiling__off_abandoned",
+       "pos": [
+        1.9,
+        3.02,
+        0.75
+       ],
+       "rot": 0.0
+      }
+     ]
+    }
+   }
+  ],
+  "inn": [
+   {
+    "setup": "kit_inn",
+    "title": "The Vrana Inn's taproom, furnished",
+    "storey": 0,
+    "scenes": {
+     "lived": "res://cordatix/psx_horror_village_props/setups/kit_inn__lived.tscn",
+     "abandoned": "res://cordatix/psx_horror_village_props/setups/kit_inn__abandoned.tscn"
+    },
+    "props": {
+     "lived": [
+      {
+       "variant": "back_bar",
+       "pos": [
+        1.95,
+        0.02,
+        -3.497
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "bar_counter",
+       "pos": [
+        2.0,
+        0.02,
+        -2.05
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "beer_tap",
+       "pos": [
+        2.19,
+        1.07,
+        -2.07
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "guest_book",
+       "pos": [
+        1.24,
+        1.07,
+        -2.03
+       ],
+       "rot": 20.0
+      },
+      {
+       "variant": "glasses_tray",
+       "pos": [
+        1.74,
+        1.07,
+        -2.09
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "beer_keg",
+       "pos": [
+        4.25,
+        0.02,
+        -3.2
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "beer_keg",
+       "pos": [
+        3.7,
+        0.02,
+        -3.25
+       ],
+       "rot": 30.0
+      },
+      {
+       "variant": "stove_tiled",
+       "pos": [
+        -4.357,
+        0.02,
+        -2.4
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "table_inn",
+       "pos": [
+        -3.0,
+        0.02,
+        2.0
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "bench_inn",
+       "pos": [
+        -3.0,
+        0.02,
+        2.68
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "bench_inn",
+       "pos": [
+        -3.0,
+        0.02,
+        1.32
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "table_inn",
+       "pos": [
+        2.2,
+        0.02,
+        2.0
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "bench_inn",
+       "pos": [
+        2.2,
+        0.02,
+        2.68
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "bench_inn",
+       "pos": [
+        2.2,
+        0.02,
+        1.32
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "table_inn",
+       "pos": [
+        -2.0,
+        0.02,
+        -0.6
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "bench_inn",
+       "pos": [
+        -1.32,
+        0.02,
+        -0.6
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "jukebox",
+       "pos": [
+        4.407,
+        0.02,
+        2.55
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "coat_hooks",
+       "pos": [
+        -4.699,
+        0.6,
+        2.75
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "bar_stool",
+       "pos": [
+        1.25,
+        0.02,
+        -1.2
+       ],
+       "rot": -15.0
+      },
+      {
+       "variant": "bar_stool",
+       "pos": [
+        2.05,
+        0.02,
+        -1.2
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "bar_stool",
+       "pos": [
+        2.85,
+        0.02,
+        -1.2
+       ],
+       "rot": 15.0
+      },
+      {
+       "variant": "lamp_ceiling__lit",
+       "pos": [
+        -3.0,
+        3.02,
+        2.0
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "lamp_ceiling__lit",
+       "pos": [
+        2.2,
+        3.02,
+        2.0
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "lamp_ceiling__lit",
+       "pos": [
+        2.0,
+        3.02,
+        -2.75
+       ],
+       "rot": 0.0
+      }
+     ],
+     "abandoned": [
+      {
+       "variant": "back_bar__abandoned",
+       "pos": [
+        1.95,
+        0.02,
+        -3.497
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "bar_counter__abandoned",
+       "pos": [
+        2.0,
+        0.02,
+        -2.05
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "beer_tap__abandoned",
+       "pos": [
+        2.19,
+        1.07,
+        -2.07
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "guest_book__abandoned",
+       "pos": [
+        1.24,
+        1.07,
+        -2.03
+       ],
+       "rot": 20.0
+      },
+      {
+       "variant": "glasses_tray__abandoned",
+       "pos": [
+        1.74,
+        1.07,
+        -2.09
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "beer_keg__abandoned",
+       "pos": [
+        4.25,
+        0.02,
+        -3.2
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "beer_keg__abandoned",
+       "pos": [
+        3.7,
+        0.02,
+        -3.25
+       ],
+       "rot": 30.0
+      },
+      {
+       "variant": "stove_tiled__abandoned",
+       "pos": [
+        -4.357,
+        0.02,
+        -2.4
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "table_inn__abandoned",
+       "pos": [
+        -3.0,
+        0.02,
+        2.0
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "bench_inn__abandoned",
+       "pos": [
+        -3.0,
+        0.02,
+        2.68
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "bench_inn__abandoned",
+       "pos": [
+        -3.0,
+        0.02,
+        1.32
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "table_inn__abandoned",
+       "pos": [
+        2.2,
+        0.02,
+        2.0
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "bench_inn__abandoned",
+       "pos": [
+        2.2,
+        0.02,
+        2.68
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "bench_inn__abandoned",
+       "pos": [
+        2.2,
+        0.02,
+        1.32
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "table_inn__abandoned",
+       "pos": [
+        -2.0,
+        0.02,
+        -0.6
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "bench_inn__abandoned",
+       "pos": [
+        -1.32,
+        0.02,
+        -0.6
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "jukebox__abandoned",
+       "pos": [
+        4.407,
+        0.02,
+        2.55
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "coat_hooks__abandoned",
+       "pos": [
+        -4.699,
+        0.6,
+        2.75
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "bar_stool__abandoned",
+       "pos": [
+        1.2,
+        0.02,
+        -1.1
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "bar_stool__abandoned",
+       "pos": [
+        2.4,
+        0.02,
+        -0.45
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "bar_stool__abandoned",
+       "pos": [
+        3.35,
+        0.02,
+        -1.25
+       ],
+       "rot": 20.0
+      },
+      {
+       "variant": "lamp_ceiling__off_abandoned",
+       "pos": [
+        -3.0,
+        3.02,
+        2.0
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "lamp_ceiling__off_abandoned",
+       "pos": [
+        2.2,
+        3.02,
+        2.0
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "lamp_ceiling__off_abandoned",
+       "pos": [
+        2.0,
+        3.02,
+        -2.75
+       ],
+       "rot": 0.0
+      }
+     ]
+    }
+   },
+   {
+    "setup": "kit_inn_upstairs",
+    "title": "The Vrana Inn's guest room, furnished",
+    "storey": 1,
+    "scenes": {
+     "lived": "res://cordatix/psx_horror_village_props/setups/kit_inn_upstairs__lived.tscn",
+     "abandoned": "res://cordatix/psx_horror_village_props/setups/kit_inn_upstairs__abandoned.tscn"
+    },
+    "props": {
+     "lived": [
+      {
+       "variant": "bed_wood",
+       "pos": [
+        3.667,
+        0.02,
+        -2.66
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "wardrobe",
+       "pos": [
+        4.407,
+        0.02,
+        2.65
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "chest_drawers",
+       "pos": [
+        -4.467,
+        0.02,
+        -2.95
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "rug",
+       "pos": [
+        2.4,
+        0.02,
+        0.4
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "suitcase",
+       "pos": [
+        2.2,
+        0.02,
+        -1.7
+       ],
+       "rot": 80.0
+      }
+     ],
+     "abandoned": [
+      {
+       "variant": "bed_wood__abandoned",
+       "pos": [
+        3.667,
+        0.02,
+        -2.66
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "wardrobe__closed_abandoned",
+       "pos": [
+        4.407,
+        0.02,
+        2.65
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "chest_drawers__closed_abandoned",
+       "pos": [
+        -4.467,
+        0.02,
+        -2.95
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "rug__abandoned",
+       "pos": [
+        2.4,
+        0.02,
+        0.4
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "suitcase__closed_abandoned",
+       "pos": [
+        2.2,
+        0.02,
+        -1.7
+       ],
+       "rot": 80.0
+      }
+     ]
+    }
+   }
+  ],
+  "longhouse": [
+   {
+    "setup": "kit_longhouse",
+    "title": "The long farmhouse, furnished",
+    "storey": 0,
+    "scenes": {
+     "lived": "res://cordatix/psx_horror_village_props/setups/kit_longhouse__lived.tscn",
+     "abandoned": "res://cordatix/psx_horror_village_props/setups/kit_longhouse__abandoned.tscn"
+    },
+    "props": {
+     "lived": [
+      {
+       "variant": "dresser_kitchen",
+       "pos": [
+        -3.016,
+        0.02,
+        -2.447
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "coffee_grinder",
+       "pos": [
+        -2.766,
+        0.92,
+        -2.367
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "jars_preserves",
+       "pos": [
+        -3.216,
+        0.92,
+        -2.387
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "sink_kitchen",
+       "pos": [
+        -5.422,
+        0.02,
+        1.6
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "table_kitchen",
+       "pos": [
+        -3.0,
+        0.02,
+        0.6
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "place_setting",
+       "pos": [
+        -3.0,
+        0.781,
+        0.45
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "bread_loaf",
+       "pos": [
+        -2.72,
+        0.78,
+        0.78
+       ],
+       "rot": 25.0
+      },
+      {
+       "variant": "chair_kitchen",
+       "pos": [
+        -3.0,
+        0.02,
+        -0.1
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "chair_kitchen",
+       "pos": [
+        -3.0,
+        0.02,
+        1.3
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "log_basket",
+       "pos": [
+        -1.2,
+        0.02,
+        -2.25
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "bed_wood",
+       "pos": [
+        4.667,
+        0.02,
+        -1.4589
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "rug",
+       "pos": [
+        2.5,
+        0.02,
+        -0.9
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "wardrobe",
+       "pos": [
+        1.0,
+        0.02,
+        -2.407
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "suitcase",
+       "pos": [
+        2.25,
+        0.02,
+        -2.35
+       ],
+       "rot": 6.0
+      },
+      {
+       "variant": "chest_drawers",
+       "pos": [
+        1.0,
+        0.02,
+        2.467
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "washstand",
+       "pos": [
+        5.492,
+        0.02,
+        1.587
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "chair_kitchen",
+       "pos": [
+        4.55,
+        0.02,
+        1.6
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "range_kitchen__lit",
+       "pos": [
+        -5.397,
+        0.02,
+        -1.6
+       ],
+       "rot": 90.0
+      }
+     ],
+     "abandoned": [
+      {
+       "variant": "dresser_kitchen__closed_abandoned",
+       "pos": [
+        -3.016,
+        0.02,
+        -2.447
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "coffee_grinder__abandoned",
+       "pos": [
+        -2.766,
+        0.92,
+        -2.367
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "jars_preserves__abandoned",
+       "pos": [
+        -3.216,
+        0.92,
+        -2.387
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "sink_kitchen__abandoned",
+       "pos": [
+        -5.422,
+        0.02,
+        1.6
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "table_kitchen__abandoned",
+       "pos": [
+        -3.0,
+        0.02,
+        0.6
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "place_setting__abandoned",
+       "pos": [
+        -3.0,
+        0.781,
+        0.45
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "bread_loaf__abandoned",
+       "pos": [
+        -2.72,
+        0.78,
+        0.78
+       ],
+       "rot": 25.0
+      },
+      {
+       "variant": "chair_kitchen__abandoned",
+       "pos": [
+        -3.0,
+        0.02,
+        -0.1
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "chair_kitchen__abandoned",
+       "pos": [
+        -3.0,
+        0.02,
+        1.3
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "log_basket__abandoned",
+       "pos": [
+        -1.2,
+        0.02,
+        -2.25
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "bed_wood__abandoned",
+       "pos": [
+        4.667,
+        0.02,
+        -1.4589
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "rug__abandoned",
+       "pos": [
+        2.5,
+        0.02,
+        -0.9
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "wardrobe__closed_abandoned",
+       "pos": [
+        1.0,
+        0.02,
+        -2.407
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "suitcase__closed_abandoned",
+       "pos": [
+        2.25,
+        0.02,
+        -2.35
+       ],
+       "rot": 6.0
+      },
+      {
+       "variant": "chest_drawers__closed_abandoned",
+       "pos": [
+        1.0,
+        0.02,
+        2.467
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "washstand__abandoned",
+       "pos": [
+        5.492,
+        0.02,
+        1.587
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "chair_kitchen__abandoned",
+       "pos": [
+        4.55,
+        0.02,
+        1.6
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "range_kitchen__cold_abandoned",
+       "pos": [
+        -5.397,
+        0.02,
+        -1.6
+       ],
+       "rot": 90.0
+      }
+     ]
+    }
+   }
+  ],
+  "mill_house": [
+   {
+    "setup": "kit_mill_house",
+    "title": "The mill house's ground floor, furnished",
+    "storey": 0,
+    "scenes": {
+     "lived": "res://cordatix/psx_horror_village_props/setups/kit_mill_house__lived.tscn",
+     "abandoned": "res://cordatix/psx_horror_village_props/setups/kit_mill_house__abandoned.tscn"
+    },
+    "props": {
+     "lived": [
+      {
+       "variant": "rug",
+       "pos": [
+        -1.6,
+        0.02,
+        0.0
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "coffee_table",
+       "pos": [
+        -1.9,
+        0.03,
+        0.0
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "armchair",
+       "pos": [
+        -0.4,
+        0.02,
+        0.0
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "tv_table",
+       "pos": [
+        -3.487,
+        0.02,
+        1.95
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "tv_portable__on",
+       "pos": [
+        -3.487,
+        0.57,
+        1.95
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "clock_wall",
+       "pos": [
+        -3.699,
+        1.45,
+        -1.85
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "kettle",
+       "pos": [
+        3.377,
+        0.87,
+        -1.58
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "sink_kitchen",
+       "pos": [
+        3.422,
+        0.02,
+        -0.05
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "bread_bin",
+       "pos": [
+        3.422,
+        0.88,
+        0.225
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "dresser_kitchen",
+       "pos": [
+        3.447,
+        0.02,
+        1.634
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "table_kitchen",
+       "pos": [
+        1.6,
+        0.02,
+        0.35
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "place_setting",
+       "pos": [
+        1.6,
+        0.781,
+        0.2
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "jar_preserves",
+       "pos": [
+        1.3,
+        0.78,
+        0.5
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "chair_kitchen",
+       "pos": [
+        1.6,
+        0.02,
+        -0.35
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "chair_kitchen",
+       "pos": [
+        0.8,
+        0.02,
+        0.35
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "chair_kitchen",
+       "pos": [
+        1.6,
+        0.02,
+        1.05
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "range_kitchen__lit",
+       "pos": [
+        3.397,
+        0.02,
+        -1.8
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "lamp_ceiling__lit",
+       "pos": [
+        -1.75,
+        3.02,
+        0.0
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "lamp_ceiling__lit",
+       "pos": [
+        1.6,
+        3.02,
+        0.35
+       ],
+       "rot": 0.0
+      }
+     ],
+     "abandoned": [
+      {
+       "variant": "rug__abandoned",
+       "pos": [
+        -1.6,
+        0.02,
+        0.0
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "coffee_table__abandoned",
+       "pos": [
+        -1.9,
+        0.03,
+        0.0
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "armchair__abandoned",
+       "pos": [
+        -0.4,
+        0.02,
+        0.0
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "tv_table__abandoned",
+       "pos": [
+        -3.487,
+        0.02,
+        1.95
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "tv_portable__on_abandoned",
+       "pos": [
+        -3.487,
+        0.57,
+        1.95
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "clock_wall__abandoned",
+       "pos": [
+        -3.699,
+        1.45,
+        -1.85
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "kettle__abandoned",
+       "pos": [
+        3.377,
+        0.87,
+        -1.58
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "sink_kitchen__abandoned",
+       "pos": [
+        3.422,
+        0.02,
+        -0.05
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "bread_bin__closed_abandoned",
+       "pos": [
+        3.422,
+        0.88,
+        0.225
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "dresser_kitchen__closed_abandoned",
+       "pos": [
+        3.447,
+        0.02,
+        1.634
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "table_kitchen__abandoned",
+       "pos": [
+        1.6,
+        0.02,
+        0.35
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "place_setting__abandoned",
+       "pos": [
+        1.6,
+        0.781,
+        0.2
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "jar_preserves__abandoned",
+       "pos": [
+        1.3,
+        0.78,
+        0.5
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "chair_kitchen__abandoned",
+       "pos": [
+        1.6,
+        0.02,
+        -0.35
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "chair_kitchen__abandoned",
+       "pos": [
+        0.8,
+        0.02,
+        0.35
+       ],
+       "rot": 90.0
+      },
+      {
+       "variant": "chair_kitchen__abandoned",
+       "pos": [
+        1.6,
+        0.02,
+        1.05
+       ],
+       "rot": 180.0
+      },
+      {
+       "variant": "range_kitchen__cold_abandoned",
+       "pos": [
+        3.397,
+        0.02,
+        -1.8
+       ],
+       "rot": -90.0
+      },
+      {
+       "variant": "lamp_ceiling__off_abandoned",
+       "pos": [
+        -1.75,
+        3.02,
+        0.0
+       ],
+       "rot": 0.0
+      },
+      {
+       "variant": "lamp_ceiling__off_abandoned",
+       "pos": [
+        1.6,
+        3.02,
+        0.35
+       ],
+       "rot": 0.0
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,269 @@
+{
+ "piece": "TV Face",
+ "fps": 30,
+ "clips": {
+  "Off": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true
+  },
+  "OffPrint": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true
+  },
+  "Static": {
+   "frames": 37,
+   "seconds": 1.2,
+   "loop": true
+  },
+  "Face": {
+   "frames": 109,
+   "seconds": 3.6,
+   "loop": true
+  },
+  "Close": {
+   "frames": 37,
+   "seconds": 1.2,
+   "loop": true
+  },
+  "TurnOn": {
+   "frames": 37,
+   "seconds": 1.2,
+   "loop": false
+  },
+  "FaceIn": {
+   "frames": 73,
+   "seconds": 2.4,
+   "loop": false
+  },
+  "TurnOff": {
+   "frames": 37,
+   "seconds": 1.2,
+   "loop": false
+  },
+  "TurnOffHalf": {
+   "frames": 37,
+   "seconds": 1.2,
+   "loop": false
+  },
+  "TurnOffPrint": {
+   "frames": 37,
+   "seconds": 1.2,
+   "loop": false
+  }
+ },
+ "states": [
+  {
+   "name": "off",
+   "clip": "Off",
+   "hides_meshes": [
+    "Face",
+    "Face_close",
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "static",
+   "clip": "Static",
+   "hides_meshes": [
+    "Face_close",
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "face",
+   "clip": "Face",
+   "hides_meshes": [
+    "Face_close",
+    "Trace"
+   ],
+   "looks_at_player": true,
+   "look_limits_deg": {
+    "yaw": 40.0,
+    "down": 6.0,
+    "up": 8.0
+   }
+  },
+  {
+   "name": "close",
+   "clip": "Close",
+   "hides_meshes": [
+    "Face"
+   ],
+   "looks_at_player": true,
+   "turns_only_unseen": true,
+   "look_limits_deg": {
+    "yaw": 10.0,
+    "down": 3.0,
+    "up": 3.0
+   }
+  },
+  {
+   "name": "off_print",
+   "clip": "OffPrint",
+   "hides_meshes": [
+    "Face",
+    "Face_close"
+   ],
+   "looks_at_player": false
+  }
+ ],
+ "transitions": [
+  {
+   "clip": "TurnOn",
+   "from": "off",
+   "to": "static",
+   "exit_time": 0.0,
+   "exit_seconds": 0.0,
+   "may_start_anywhere_with_blend_seconds": 0.4
+  },
+  {
+   "clip": "FaceIn",
+   "from": "static",
+   "to": "face",
+   "exit_time": 0.0,
+   "exit_seconds": 0.0,
+   "look_fades_in_seconds": [
+    0.9,
+    2.2
+   ]
+  },
+  {
+   "clip": "TurnOff",
+   "from": "face",
+   "to": "off",
+   "exit_time": 0.0,
+   "exit_seconds": 0.0,
+   "look_fades_in_seconds": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "clip": "TurnOffHalf",
+   "from": "face",
+   "to": "off",
+   "exit_time": 0.5,
+   "exit_seconds": 1.8,
+   "look_fades_in_seconds": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "clip": "TurnOffPrint",
+   "from": "close",
+   "to": "off_print",
+   "exit_time": 0.0,
+   "exit_seconds": 0.0,
+   "look_fades_in_seconds": [
+    0.0,
+    0.5
+   ]
+  }
+ ],
+ "start": "off",
+ "triggers": [
+  {
+   "on": "enter",
+   "to": [
+    "static"
+   ],
+   "when_in": [
+    "off"
+   ]
+  },
+  {
+   "on": "after",
+   "to": [
+    "face"
+   ],
+   "when_in": [
+    "static"
+   ],
+   "seconds": 1.5,
+   "spread": 0.5
+  },
+  {
+   "on": "unseen",
+   "to": [
+    "close"
+   ],
+   "when_in": [
+    "face"
+   ]
+  },
+  {
+   "on": "approach",
+   "to": [
+    "off"
+   ],
+   "when_in": [
+    "face"
+   ]
+  },
+  {
+   "on": "approach",
+   "to": [
+    "off_print"
+   ],
+   "when_in": [
+    "close"
+   ]
+  }
+ ],
+ "unseen_delay_s": 0.75,
+ "approach_m": 1.2,
+ "look_at": {
+  "bones": [
+   [
+    "UpperChest",
+    0.15
+   ],
+   [
+    "Neck",
+    0.35
+   ],
+   [
+    "Head",
+    0.5
+   ]
+  ],
+  "limits_deg": {
+   "yaw": 40.0,
+   "down": 6.0,
+   "up": 8.0
+  }
+ },
+ "lights": [
+  {
+   "name": "Screen",
+   "position_m": [
+    0.0,
+    0.615,
+    0.46
+   ],
+   "color": "#9CC4E8",
+   "range_m": 3.6,
+   "energy_by_state": {
+    "off": 0.0,
+    "static": 0.62,
+    "face": 0.42,
+    "close": 0.5,
+    "off_print": 0.0
+   },
+   "flicker": {
+    "states": [
+     "static",
+     "face",
+     "close"
+    ],
+    "amount": 0.12,
+    "hz": 1.6
+   }
+  }
+ ]
+}

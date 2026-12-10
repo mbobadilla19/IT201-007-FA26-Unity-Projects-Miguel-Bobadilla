@@ -1,0 +1,21 @@
+{
+ "piece": "Car Park Attendant",
+ "fps": 30,
+ "clips": {
+  "Standing": {
+   "frames": 151,
+   "seconds": 5.0,
+   "loop": true
+  }
+ },
+ "states": [
+  {
+   "name": "standing",
+   "clip": "Standing",
+   "hides_meshes": [],
+   "looks_at_player": false
+  }
+ ],
+ "transitions": [],
+ "start": "standing"
+}

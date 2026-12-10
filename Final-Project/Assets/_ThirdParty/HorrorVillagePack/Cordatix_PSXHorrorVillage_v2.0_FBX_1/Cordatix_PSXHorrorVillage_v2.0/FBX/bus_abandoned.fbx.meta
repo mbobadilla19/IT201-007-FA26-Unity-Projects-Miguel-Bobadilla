@@ -1,0 +1,221 @@
+fileFormatVersion: 2
+guid: a5e2ea5750284684f87d1686bbb8c59d
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_bus_blind_torn
+    second: {fileID: 2100000, guid: 9510322793742d2499a733ce0b2f8038, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_bus_cream_old
+    second: {fileID: 2100000, guid: 96163b155d3180c4fbf235fce375e0e0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_bus_dash
+    second: {fileID: 2100000, guid: fa154205ecc955b429f0b2af8ce55088, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_bus_floor_old
+    second: {fileID: 2100000, guid: b99b6b90cc409f64cbd8698c84aa7a61, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_bus_green_old
+    second: {fileID: 2100000, guid: 9c7b85936004de04c8a0ac83e6694c09, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_bus_liner_old
+    second: {fileID: 2100000, guid: a873fb889dee05248aa320e73c22320d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_bus_screen_broken
+    second: {fileID: 2100000, guid: febf740e9cd2d104191ad9ee1332cc5a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_bus_seat_old
+    second: {fileID: 2100000, guid: 0e2c4bae12c5ab64d89faa93fb35eed0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_bus_stripe_old
+    second: {fileID: 2100000, guid: 7028b8d1b3c1470478f63b13006a4855, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_bus_window_broken_a
+    second: {fileID: 2100000, guid: 994f6bea7b662d8459b5d2da95870616, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_bus_window_broken_b
+    second: {fileID: 2100000, guid: c86be9cb6d7d6864ab5e076895228cc4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_bus_window_grimy
+    second: {fileID: 2100000, guid: 7127abdca148bd14185df5206b974cd9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_chassis_rust
+    second: {fileID: 2100000, guid: 89e0f7c8dbfb54a41849b4b16df3e191, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_grass
+    second: {fileID: 2100000, guid: 8f04b96435ec2b243b3af54a70e72426, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_lamp_dead
+    second: {fileID: 2100000, guid: 954e94c30890c2c4fa8c019916dde7a1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_plate_old
+    second: {fileID: 2100000, guid: 84f10a50565e45d45bec34776652fcae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_rim_rust
+    second: {fileID: 2100000, guid: ec9768caf8fa30b438ad2c58185ef917, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_rubber_old
+    second: {fileID: 2100000, guid: 2edfaf0859db9e947bc9ff9927acba45, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_slats_rust
+    second: {fileID: 2100000, guid: c6bdc162cc81a4448af6f283002f36da, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_steel_rust
+    second: {fileID: 2100000, guid: 49288bc5bfc5e434dab61640373e9b6c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_tail_dead
+    second: {fileID: 2100000, guid: ed92a6eab5c0bf549ba95ad09254b907, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: vi_vehicles_tread_old
+    second: {fileID: 2100000, guid: 31e6b743d0a23a34eacbba9671270fb7, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,105 @@
+person,clip,event,frame,seconds,normalized,data
+office_worker,Walk,step,0,0.000,0.0000,"{""foot"": ""Left""}"
+office_worker,Walk,step,14,0.467,0.4828,"{""foot"": ""Right""}"
+office_worker,Stroll,step,0,0.000,0.0000,"{""foot"": ""Left""}"
+office_worker,Stroll,step,18,0.600,0.2500,"{""foot"": ""Right""}"
+office_worker,Stroll,step,36,1.200,0.5000,"{""foot"": ""Left""}"
+office_worker,Stroll,step,54,1.800,0.7500,"{""foot"": ""Right""}"
+office_worker,Run,step,0,0.000,0.0000,"{""foot"": ""Left""}"
+office_worker,Run,step,10,0.333,0.4762,"{""foot"": ""Right""}"
+office_worker,Flee,step,0,0.000,0.0000,"{""foot"": ""Left""}"
+office_worker,Flee,step,9,0.300,0.2500,"{""foot"": ""Right""}"
+office_worker,Flee,step,18,0.600,0.5000,"{""foot"": ""Left""}"
+office_worker,Flee,step,27,0.900,0.7500,"{""foot"": ""Right""}"
+office_worker,TurnLeft,step,14,0.467,0.5185,"{""foot"": ""Left""}"
+office_worker,TurnLeft,step,25,0.833,0.9259,"{""foot"": ""Right""}"
+office_worker,TurnRight,step,14,0.467,0.5185,"{""foot"": ""Right""}"
+office_worker,TurnRight,step,25,0.833,0.9259,"{""foot"": ""Left""}"
+office_worker,Talk,voice,0,0.000,0.0000,
+office_worker,PhoneLook,phone,0,0.000,0.0000,"{""show"": true}"
+office_worker,PhoneCall,phone,0,0.000,0.0000,"{""show"": true}"
+office_worker,PhoneCall,voice,0,0.000,0.0000,
+office_worker,SitDown,sit,34,1.133,0.6296,
+office_worker,SitDown,step,40,1.333,0.7407,"{""foot"": ""Left""}"
+office_worker,SitDown,step,45,1.500,0.8333,"{""foot"": ""Right""}"
+office_worker,SitPhone,phone,0,0.000,0.0000,"{""show"": true}"
+office_worker,SitType,type,0,0.000,0.0000,
+office_worker,SitType,type,9,0.300,0.1000,
+office_worker,SitType,type,18,0.600,0.2000,
+office_worker,SitType,type,27,0.900,0.3000,
+office_worker,SitType,type,36,1.200,0.4000,
+office_worker,SitType,type,45,1.500,0.5000,
+office_worker,SitType,type,54,1.800,0.6000,
+office_worker,SitType,type,63,2.100,0.7000,
+office_worker,SitType,type,72,2.400,0.8000,
+office_worker,SitType,type,81,2.700,0.9000,
+office_worker,StandUp,step,3,0.100,0.0625,"{""foot"": ""Right""}"
+office_worker,StandUp,step,6,0.200,0.1250,"{""foot"": ""Left""}"
+office_worker,StandUp,stand,48,1.600,1.0000,
+office_worker,Startle,gasp,3,0.100,0.0769,
+office_worker,BackAway,step,16,0.533,0.3333,
+office_worker,BackAway,step,28,0.933,0.5833,
+office_worker,BackAway,step,39,1.300,0.8125,
+office_worker,Hit,gasp,1,0.033,0.0417,
+office_worker,Fall,fall,24,0.800,0.4000,
+office_worker,Fall,land,32,1.067,0.5333,
+office_worker,SitTalk,voice,0,0.000,0.0000,
+office_worker,PhoneWalk,phone,0,0.000,0.0000,"{""show"": true}"
+office_worker,PhoneWalk,step,0,0.000,0.0000,"{""foot"": ""Left""}"
+office_worker,PhoneWalk,step,15,0.500,0.5000,"{""foot"": ""Right""}"
+office_worker,Carry,box,0,0.000,0.0000,"{""show"": true}"
+office_worker,Carry,step,0,0.000,0.0000,"{""foot"": ""Left""}"
+office_worker,Carry,step,15,0.500,0.5000,"{""foot"": ""Right""}"
+office_worker,CarryIdle,box,0,0.000,0.0000,"{""show"": true}"
+young_man,Walk,step,0,0.000,0.0000,"{""foot"": ""Left""}"
+young_man,Walk,step,16,0.533,0.5161,"{""foot"": ""Right""}"
+young_man,Stroll,step,0,0.000,0.0000,"{""foot"": ""Left""}"
+young_man,Stroll,step,19,0.633,0.2500,"{""foot"": ""Right""}"
+young_man,Stroll,step,38,1.267,0.5000,"{""foot"": ""Left""}"
+young_man,Stroll,step,57,1.900,0.7500,"{""foot"": ""Right""}"
+young_man,Run,step,0,0.000,0.0000,"{""foot"": ""Left""}"
+young_man,Run,step,11,0.367,0.5000,"{""foot"": ""Right""}"
+young_man,Flee,step,0,0.000,0.0000,"{""foot"": ""Left""}"
+young_man,Flee,step,10,0.333,0.2500,"{""foot"": ""Right""}"
+young_man,Flee,step,20,0.667,0.5000,"{""foot"": ""Left""}"
+young_man,Flee,step,30,1.000,0.7500,"{""foot"": ""Right""}"
+young_man,TurnLeft,step,14,0.467,0.5185,"{""foot"": ""Left""}"
+young_man,TurnLeft,step,25,0.833,0.9259,"{""foot"": ""Right""}"
+young_man,TurnRight,step,14,0.467,0.5185,"{""foot"": ""Right""}"
+young_man,TurnRight,step,25,0.833,0.9259,"{""foot"": ""Left""}"
+young_man,Talk,voice,0,0.000,0.0000,
+young_man,PhoneLook,phone,0,0.000,0.0000,"{""show"": true}"
+young_man,PhoneCall,phone,0,0.000,0.0000,"{""show"": true}"
+young_man,PhoneCall,voice,0,0.000,0.0000,
+young_man,SitDown,sit,34,1.133,0.6296,
+young_man,SitDown,step,40,1.333,0.7407,"{""foot"": ""Left""}"
+young_man,SitDown,step,45,1.500,0.8333,"{""foot"": ""Right""}"
+young_man,SitPhone,phone,0,0.000,0.0000,"{""show"": true}"
+young_man,SitType,type,0,0.000,0.0000,
+young_man,SitType,type,9,0.300,0.1000,
+young_man,SitType,type,18,0.600,0.2000,
+young_man,SitType,type,27,0.900,0.3000,
+young_man,SitType,type,36,1.200,0.4000,
+young_man,SitType,type,45,1.500,0.5000,
+young_man,SitType,type,54,1.800,0.6000,
+young_man,SitType,type,63,2.100,0.7000,
+young_man,SitType,type,72,2.400,0.8000,
+young_man,SitType,type,81,2.700,0.9000,
+young_man,StandUp,step,3,0.100,0.0625,"{""foot"": ""Right""}"
+young_man,StandUp,step,6,0.200,0.1250,"{""foot"": ""Left""}"
+young_man,StandUp,stand,48,1.600,1.0000,
+young_man,Startle,gasp,3,0.100,0.0769,
+young_man,BackAway,step,16,0.533,0.3333,
+young_man,BackAway,step,28,0.933,0.5833,
+young_man,BackAway,step,39,1.300,0.8125,
+young_man,Hit,gasp,1,0.033,0.0417,
+young_man,Fall,fall,24,0.800,0.4000,
+young_man,Fall,land,32,1.067,0.5333,
+young_man,SitTalk,voice,0,0.000,0.0000,
+young_man,PhoneWalk,phone,0,0.000,0.0000,"{""show"": true}"
+young_man,PhoneWalk,step,0,0.000,0.0000,"{""foot"": ""Left""}"
+young_man,PhoneWalk,step,16,0.533,0.5000,"{""foot"": ""Right""}"
+young_man,Carry,box,0,0.000,0.0000,"{""show"": true}"
+young_man,Carry,step,0,0.000,0.0000,"{""foot"": ""Left""}"
+young_man,Carry,step,16,0.533,0.5000,"{""foot"": ""Right""}"
+young_man,CarryIdle,box,0,0.000,0.0000,"{""show"": true}"

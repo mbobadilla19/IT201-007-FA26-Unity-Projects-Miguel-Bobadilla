@@ -1,0 +1,100 @@
+{
+ "items": {
+  "apple": {
+   "name": "Apple",
+   "icon": "apple.png",
+   "variants": [
+    "apple",
+    "apple__abandoned"
+   ]
+  },
+  "binoculars": {
+   "name": "Binoculars",
+   "icon": "binoculars.png",
+   "variants": [
+    "binoculars",
+    "binoculars__abandoned"
+   ]
+  },
+  "bolt_cutters": {
+   "name": "Bolt cutters",
+   "icon": "bolt_cutters.png",
+   "variants": [
+    "bolt_cutters",
+    "bolt_cutters__abandoned"
+   ]
+  },
+  "bread_loaf": {
+   "name": "Loaf of bread",
+   "icon": "bread_loaf.png",
+   "variants": [
+    "bread_loaf",
+    "bread_loaf__abandoned"
+   ]
+  },
+  "dog_collar": {
+   "name": "Dog collar",
+   "icon": "dog_collar.png",
+   "variants": [
+    "dog_collar",
+    "dog_collar__abandoned"
+   ]
+  },
+  "egg_basket": {
+   "name": "Basket of eggs",
+   "icon": "egg_basket.png",
+   "variants": [
+    "egg_basket",
+    "egg_basket__abandoned"
+   ]
+  },
+  "fuel_can": {
+   "name": "Fuel can",
+   "icon": "fuel_can.png",
+   "variants": [
+    "fuel_can",
+    "fuel_can__abandoned"
+   ]
+  },
+  "honey_jar": {
+   "name": "Jar of honey",
+   "icon": "honey_jar.png",
+   "variants": [
+    "honey_jar",
+    "honey_jar__abandoned"
+   ]
+  },
+  "jar_preserves": {
+   "name": "Jar of plums",
+   "icon": "jar_preserves.png",
+   "variants": [
+    "jar_preserves",
+    "jar_preserves__abandoned"
+   ]
+  },
+  "sausage_ring": {
+   "name": "Smoked sausage",
+   "icon": "sausage_ring.png",
+   "variants": [
+    "sausage_ring",
+    "sausage_ring__abandoned"
+   ]
+  },
+  "sickle": {
+   "name": "Sickle",
+   "icon": "sickle.png",
+   "variants": [
+    "sickle",
+    "sickle__abandoned"
+   ]
+  },
+  "village_map": {
+   "name": "Map of the valley",
+   "icon": "village_map.png",
+   "variants": [
+    "village_map",
+    "village_map__abandoned"
+   ]
+  }
+ }
+}

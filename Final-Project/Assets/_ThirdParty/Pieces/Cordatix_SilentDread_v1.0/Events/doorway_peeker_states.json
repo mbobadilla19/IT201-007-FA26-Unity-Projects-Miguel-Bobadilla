@@ -1,0 +1,95 @@
+{
+ "piece": "Doorway Peeker",
+ "fps": 30,
+ "clips": {
+  "Closed": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true
+  },
+  "Ajar": {
+   "frames": 181,
+   "seconds": 6.0,
+   "loop": true
+  },
+  "Peeking": {
+   "frames": 121,
+   "seconds": 4.0,
+   "loop": true
+  },
+  "Withdraw": {
+   "frames": 91,
+   "seconds": 3.0,
+   "loop": false
+  }
+ },
+ "states": [
+  {
+   "name": "closed",
+   "clip": "Closed",
+   "hides_meshes": [
+    "Peeker"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "ajar",
+   "clip": "Ajar",
+   "hides_meshes": [
+    "Peeker"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "peeking",
+   "clip": "Peeking",
+   "hides_meshes": [],
+   "looks_at_player": false
+  }
+ ],
+ "transitions": [
+  {
+   "clip": "Withdraw",
+   "from": "peeking",
+   "to": "closed",
+   "exit_time": 0.0,
+   "exit_seconds": 0.0,
+   "may_start_anywhere_with_blend_seconds": 0.4
+  }
+ ],
+ "start": "closed",
+ "triggers": [
+  {
+   "on": "enter",
+   "to": [
+    "ajar"
+   ],
+   "when_in": [
+    "closed"
+   ],
+   "delay_s": 3.0,
+   "once": true
+  },
+  {
+   "on": "unseen",
+   "to": [
+    "peeking"
+   ],
+   "when_in": [
+    "ajar"
+   ]
+  },
+  {
+   "on": "approach",
+   "to": [
+    "closed"
+   ],
+   "when_in": [
+    "peeking"
+   ]
+  }
+ ],
+ "unseen_delay_s": 0.75,
+ "approach_m": 2.0,
+ "look_at": null
+}

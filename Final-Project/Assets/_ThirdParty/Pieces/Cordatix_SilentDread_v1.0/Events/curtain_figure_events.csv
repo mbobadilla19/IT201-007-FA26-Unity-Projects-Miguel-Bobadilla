@@ -1,0 +1,4 @@
+clip,frame,seconds,normalized_time,event
+Standing,48,1.6000,0.2667,breath
+Closer,72,2.4000,0.4000,breath
+OpenCurtains,4,0.1333,0.0667,roll

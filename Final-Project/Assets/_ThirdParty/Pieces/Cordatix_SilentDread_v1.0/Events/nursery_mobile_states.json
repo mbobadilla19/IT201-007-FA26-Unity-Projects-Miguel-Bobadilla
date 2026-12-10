@@ -1,0 +1,195 @@
+{
+ "piece": "Nursery Mobile Shadow",
+ "fps": 30,
+ "clips": {
+  "Turning": {
+   "frames": 151,
+   "seconds": 5.0,
+   "loop": true
+  },
+  "Reaching": {
+   "frames": 151,
+   "seconds": 5.0,
+   "loop": true
+  },
+  "Leaning": {
+   "frames": 151,
+   "seconds": 5.0,
+   "loop": true
+  },
+  "Still": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true
+  },
+  "Tucked": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true
+  },
+  "StopReach": {
+   "frames": 91,
+   "seconds": 3.0,
+   "loop": false
+  },
+  "StopReachB": {
+   "frames": 91,
+   "seconds": 3.0,
+   "loop": false
+  },
+  "StopLean": {
+   "frames": 91,
+   "seconds": 3.0,
+   "loop": false
+  },
+  "StopLeanB": {
+   "frames": 91,
+   "seconds": 3.0,
+   "loop": false
+  }
+ },
+ "states": [
+  {
+   "name": "turning",
+   "clip": "Turning",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "reaching",
+   "clip": "Reaching",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "leaning",
+   "clip": "Leaning",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "still",
+   "clip": "Still",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "tucked",
+   "clip": "Tucked",
+   "hides_meshes": [
+    "Blanket"
+   ],
+   "looks_at_player": false
+  }
+ ],
+ "transitions": [
+  {
+   "clip": "StopReach",
+   "from": "reaching",
+   "to": "still",
+   "exit_time": 0.2467,
+   "exit_seconds": 1.2333
+  },
+  {
+   "clip": "StopReachB",
+   "from": "reaching",
+   "to": "still",
+   "exit_time": 0.7467,
+   "exit_seconds": 3.7333
+  },
+  {
+   "clip": "StopLean",
+   "from": "leaning",
+   "to": "still",
+   "exit_time": 0.2467,
+   "exit_seconds": 1.2333
+  },
+  {
+   "clip": "StopLeanB",
+   "from": "leaning",
+   "to": "still",
+   "exit_time": 0.7467,
+   "exit_seconds": 3.7333
+  }
+ ],
+ "start": "turning",
+ "triggers": [
+  {
+   "on": "always",
+   "to": [
+    "turning"
+   ]
+  },
+  {
+   "on": "unseen",
+   "to": [
+    "reaching",
+    "leaning"
+   ],
+   "when_in": [
+    "turning",
+    "reaching"
+   ]
+  },
+  {
+   "on": "approach",
+   "to": [
+    "still"
+   ],
+   "when_in": [
+    "reaching",
+    "leaning"
+   ]
+  },
+  {
+   "on": "unseen",
+   "to": [
+    "tucked"
+   ],
+   "when_in": [
+    "still"
+   ]
+  }
+ ],
+ "unseen_delay_s": 0.75,
+ "approach_m": 1.5,
+ "look_at": null,
+ "lights": [
+  {
+   "name": "Night",
+   "position_m": [
+    0.8,
+    0.46,
+    1.0
+   ],
+   "color": "#FFB36B",
+   "range_m": 4.6,
+   "energy_by_state": {
+    "turning": 1.3,
+    "reaching": 1.2,
+    "leaning": 1.1,
+    "still": 1.3,
+    "tucked": 1.3
+   },
+   "flicker": {
+    "states": [
+     "turning",
+     "reaching",
+     "leaning",
+     "still",
+     "tucked"
+    ],
+    "hz": 0.7,
+    "amount": 0.08
+   }
+  }
+ ]
+}

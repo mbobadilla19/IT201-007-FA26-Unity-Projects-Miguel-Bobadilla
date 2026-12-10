@@ -1,0 +1,46 @@
+{
+ "piece": "Man in the Car",
+ "fps": 30,
+ "clips": {
+  "Waiting": {
+   "frames": 157,
+   "seconds": 5.2,
+   "loop": true
+  },
+  "Turned": {
+   "frames": 157,
+   "seconds": 5.2,
+   "loop": true
+  },
+  "TurnRound": {
+   "frames": 73,
+   "seconds": 2.4,
+   "loop": false
+  }
+ },
+ "states": [
+  {
+   "name": "waiting",
+   "clip": "Waiting",
+   "hides_meshes": [],
+   "looks_at_player": false
+  },
+  {
+   "name": "turned",
+   "clip": "Turned",
+   "hides_meshes": [],
+   "looks_at_player": false
+  }
+ ],
+ "transitions": [
+  {
+   "clip": "TurnRound",
+   "from": "waiting",
+   "to": "turned",
+   "exit_time": 0.0,
+   "exit_seconds": 0.0,
+   "may_start_anywhere_with_blend_seconds": 0.4
+  }
+ ],
+ "start": "waiting"
+}

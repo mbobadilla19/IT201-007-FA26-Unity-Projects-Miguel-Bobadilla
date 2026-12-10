@@ -1,0 +1,115 @@
+{
+ "piece": "Bed Lump",
+ "fps": 30,
+ "clips": {
+  "Breathing": {
+   "frames": 136,
+   "seconds": 4.5,
+   "loop": true
+  },
+  "Still": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true
+  },
+  "Empty": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true
+  },
+  "Hand": {
+   "frames": 211,
+   "seconds": 7.0,
+   "loop": true
+  },
+  "HoldBreath": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": false
+  },
+  "HoldBreathHalf": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": false
+  }
+ },
+ "states": [
+  {
+   "name": "breathing",
+   "clip": "Breathing",
+   "hides_meshes": [
+    "Trace",
+    "Hand"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "still",
+   "clip": "Still",
+   "hides_meshes": [
+    "Trace",
+    "Hand"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "empty",
+   "clip": "Empty",
+   "hides_meshes": [
+    "Sheet",
+    "Hand"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "hand",
+   "clip": "Hand",
+   "hides_meshes": [
+    "Sheet"
+   ],
+   "looks_at_player": false
+  }
+ ],
+ "transitions": [
+  {
+   "clip": "HoldBreath",
+   "from": "breathing",
+   "to": "still",
+   "exit_time": 0.0,
+   "exit_seconds": 0.0
+  },
+  {
+   "clip": "HoldBreathHalf",
+   "from": "breathing",
+   "to": "still",
+   "exit_time": 0.5037,
+   "exit_seconds": 2.2667
+  }
+ ],
+ "start": "breathing",
+ "triggers": [
+  {
+   "on": "enter",
+   "to": [
+    "still"
+   ],
+   "when_in": [
+    "breathing"
+   ]
+  },
+  {
+   "on": "unseen",
+   "to": [
+    "empty",
+    "hand"
+   ],
+   "when_in": [
+    "still",
+    "empty"
+   ]
+  }
+ ],
+ "unseen_delay_s": 0.75,
+ "approach_m": 1.2,
+ "look_at": null
+}

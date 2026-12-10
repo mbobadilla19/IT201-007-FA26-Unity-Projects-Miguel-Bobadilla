@@ -1,0 +1,4 @@
+prop,spot,kind,x_m,y_m,z_m,faces,served,reserved,look_at_x_y_z
+station_bench,Seat1,SEAT,-0.64,0,0.31,the prop's front (+Z),,,
+station_bench,Seat2,SEAT,0,0,0.31,the prop's front (+Z),,,
+station_bench,Seat3,SEAT,0.64,0,0.31,the prop's front (+Z),,,

@@ -1,0 +1,114 @@
+{
+ "piece": "Family Dinner",
+ "fps": 30,
+ "clips": {
+  "Eating": {
+   "frames": 145,
+   "seconds": 4.8,
+   "loop": true
+  },
+  "Still": {
+   "frames": 121,
+   "seconds": 4.0,
+   "loop": true
+  },
+  "Turned": {
+   "frames": 121,
+   "seconds": 4.0,
+   "loop": true
+  },
+  "Gone": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true
+  },
+  "StopEating": {
+   "frames": 103,
+   "seconds": 3.4,
+   "loop": false
+  },
+  "StopEatingHalf": {
+   "frames": 103,
+   "seconds": 3.4,
+   "loop": false
+  }
+ },
+ "states": [
+  {
+   "name": "eating",
+   "clip": "Eating",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "still",
+   "clip": "Still",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "turned",
+   "clip": "Turned",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "gone",
+   "clip": "Gone",
+   "hides_meshes": [
+    "Father",
+    "Mother",
+    "Daughter"
+   ],
+   "looks_at_player": false
+  }
+ ],
+ "transitions": [
+  {
+   "clip": "StopEating",
+   "from": "eating",
+   "to": "still",
+   "exit_time": 0.0,
+   "exit_seconds": 0.0
+  },
+  {
+   "clip": "StopEatingHalf",
+   "from": "eating",
+   "to": "still",
+   "exit_time": 0.5,
+   "exit_seconds": 2.4
+  }
+ ],
+ "start": "eating",
+ "triggers": [
+  {
+   "on": "enter",
+   "to": [
+    "still"
+   ],
+   "when_in": [
+    "eating"
+   ]
+  },
+  {
+   "on": "unseen",
+   "to": [
+    "turned",
+    "gone"
+   ],
+   "when_in": [
+    "still",
+    "turned"
+   ]
+  }
+ ],
+ "unseen_delay_s": 0.75,
+ "approach_m": 1.4,
+ "look_at": null
+}

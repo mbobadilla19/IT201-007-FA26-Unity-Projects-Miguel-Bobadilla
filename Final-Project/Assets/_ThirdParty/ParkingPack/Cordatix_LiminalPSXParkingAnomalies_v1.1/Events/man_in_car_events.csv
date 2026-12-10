@@ -1,0 +1,4 @@
+clip,frame,seconds,normalized_time,event
+Waiting,12,0.4000,0.0769,breath
+Turned,12,0.4000,0.0769,breath
+TurnRound,6,0.2000,0.0833,turn

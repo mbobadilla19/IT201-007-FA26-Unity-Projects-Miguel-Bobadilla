@@ -1,0 +1,21 @@
+{
+ "piece": "Figure behind a Column",
+ "fps": 30,
+ "clips": {
+  "Standing": {
+   "frames": 157,
+   "seconds": 5.2,
+   "loop": true
+  }
+ },
+ "states": [
+  {
+   "name": "standing",
+   "clip": "Standing",
+   "hides_meshes": [],
+   "looks_at_player": false
+  }
+ ],
+ "transitions": [],
+ "start": "standing"
+}

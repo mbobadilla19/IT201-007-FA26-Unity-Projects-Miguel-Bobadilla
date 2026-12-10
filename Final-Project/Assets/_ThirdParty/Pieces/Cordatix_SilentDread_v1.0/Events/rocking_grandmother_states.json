@@ -1,0 +1,200 @@
+{
+ "piece": "Rocking Grandmother",
+ "fps": 30,
+ "clips": {
+  "Rocking": {
+   "frames": 85,
+   "seconds": 2.8,
+   "loop": true
+  },
+  "Still": {
+   "frames": 121,
+   "seconds": 4.0,
+   "loop": true
+  },
+  "Listening": {
+   "frames": 121,
+   "seconds": 4.0,
+   "loop": true
+  },
+  "Watching": {
+   "frames": 121,
+   "seconds": 4.0,
+   "loop": true
+  },
+  "Empty": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true
+  },
+  "EmptyBare": {
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true
+  },
+  "StopRocking": {
+   "frames": 73,
+   "seconds": 2.4,
+   "loop": false
+  },
+  "StopRockingHalf": {
+   "frames": 73,
+   "seconds": 2.4,
+   "loop": false
+  },
+  "Listen": {
+   "frames": 121,
+   "seconds": 4.0,
+   "loop": false
+  },
+  "RaiseHead": {
+   "frames": 187,
+   "seconds": 6.2,
+   "loop": false
+  }
+ },
+ "states": [
+  {
+   "name": "rocking",
+   "clip": "Rocking",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "still",
+   "clip": "Still",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "listening",
+   "clip": "Listening",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": true,
+   "look_limits_deg": {
+    "yaw": 55.0,
+    "down": 0.0,
+    "up": 0.0
+   }
+  },
+  {
+   "name": "watching",
+   "clip": "Watching",
+   "hides_meshes": [
+    "Trace"
+   ],
+   "looks_at_player": true
+  },
+  {
+   "name": "empty",
+   "clip": "Empty",
+   "hides_meshes": [
+    "Woman"
+   ],
+   "looks_at_player": false
+  },
+  {
+   "name": "empty_bare",
+   "clip": "EmptyBare",
+   "hides_meshes": [
+    "Woman",
+    "Trace"
+   ],
+   "looks_at_player": false
+  }
+ ],
+ "transitions": [
+  {
+   "clip": "StopRocking",
+   "from": "rocking",
+   "to": "still",
+   "exit_time": 0.0,
+   "exit_seconds": 0.0
+  },
+  {
+   "clip": "StopRockingHalf",
+   "from": "rocking",
+   "to": "still",
+   "exit_time": 0.5,
+   "exit_seconds": 1.4
+  },
+  {
+   "clip": "Listen",
+   "from": "still",
+   "to": "listening",
+   "exit_time": 0.0,
+   "exit_seconds": 0.0,
+   "may_start_anywhere_with_blend_seconds": 0.4,
+   "look_fades_in_seconds": [
+    0.6,
+    3.0
+   ]
+  },
+  {
+   "clip": "RaiseHead",
+   "from": "listening",
+   "to": "watching",
+   "exit_time": 0.0,
+   "exit_seconds": 0.0,
+   "may_start_anywhere_with_blend_seconds": 0.4
+  }
+ ],
+ "start": "rocking",
+ "triggers": [
+  {
+   "on": "enter",
+   "to": [
+    "still"
+   ],
+   "when_in": [
+    "rocking"
+   ]
+  },
+  {
+   "on": "after",
+   "to": [
+    "listening"
+   ],
+   "when_in": [
+    "still"
+   ],
+   "seconds": 1.0,
+   "spread": 0.5
+  },
+  {
+   "on": "unseen",
+   "to": [
+    "empty"
+   ],
+   "when_in": [
+    "listening",
+    "watching"
+   ]
+  }
+ ],
+ "unseen_delay_s": 0.75,
+ "approach_m": 1.2,
+ "look_at": {
+  "bones": [
+   [
+    "Neck",
+    0.4
+   ],
+   [
+    "Head",
+    0.6
+   ]
+  ],
+  "limits_deg": {
+   "yaw": 60.0,
+   "down": 15.0,
+   "up": 25.0
+  }
+ }
+}

@@ -1,0 +1,10 @@
+piece,anchor,index,x,y,z,width,height,glyph_kind,text,faces,atlas
+column,level_e,0,0.227,1.55,0.0,0.34,0.68,column,level,+X,sign_park_glyphs
+column,level_n,0,0.0,1.55,-0.227,0.34,0.68,column,level,-Z,sign_park_glyphs
+column,level_s,0,0.0,1.55,0.227,0.34,0.68,column,level,+Z,sign_park_glyphs
+column,level_w,0,-0.227,1.55,0.0,0.34,0.68,column,level,-X,sign_park_glyphs
+sign_level_hanging,level_back,0,-0.275,2.15,-0.027,0.2,0.4,hanging,level,-Z,sign_park_glyphs_hang
+sign_level_hanging,level_front,0,0.275,2.15,0.027,0.2,0.4,hanging,level,+Z,sign_park_glyphs_hang
+sign_level_wall,level,0,0.275,0.25,0.006,0.2,0.4,panel,level,+Z,sign_park_glyphs
+sign_way_out,arrow_back,0,-0.42,2.225,-0.022,0.094,0.1875,arrow,arrow,-Z,sign_park_glyphs_way
+sign_way_out,arrow_front,0,0.42,2.225,0.022,0.094,0.1875,arrow,arrow,+Z,sign_park_glyphs_way
