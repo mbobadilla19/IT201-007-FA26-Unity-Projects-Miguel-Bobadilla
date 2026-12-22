@@ -6316,6 +6316,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 9005220659476430823, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1487429731}
+    - targetCorrespondingSourceObject: {fileID: 9005220659476430823, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1487429733}
+    - targetCorrespondingSourceObject: {fileID: 9005220659476430823, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1487429732}
   m_SourcePrefab: {fileID: 100100000, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
 --- !u!1001 &672740911
 PrefabInstance:
@@ -8280,6 +8286,49 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2, y: 0, z: 2}
   m_Center: {x: 0, y: 3, z: 0}
+--- !u!1 &859342827 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 76ee013bc50d5574d9d49754f969f065, type: 3}
+  m_PrefabInstance: {fileID: 2113610895}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &859342828
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 859342827}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ccde542396636f4886e8745cf879522, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SupplyPickup
+  itemType: 3
+  batteryCharges: 3
+  bottleCount: 1
+  interactionDistance: 2.5
+  pickupThought: 
+--- !u!65 &859342829
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 859342827}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.116000175, y: 0.24848, z: 0.11599994}
+  m_Center: {x: 0, y: 0.12424, z: 0}
 --- !u!1001 &873553358
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8651,6 +8700,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SupplyPickup
   itemType: 1
   batteryCharges: 3
+  bottleCount: 1
   interactionDistance: 2.5
   pickupThought: 'A flashlight! '
 --- !u!65 &907295711
@@ -10529,6 +10579,69 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2, y: 0, z: 2}
   m_Center: {x: 0, y: 3, z: 0}
+--- !u!1001 &1096358656
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 110512, guid: b0fddd132a921e449b42a01f6f4315b3, type: 3}
+      propertyPath: m_Name
+      value: Bottle
+      objectReference: {fileID: 0}
+    - target: {fileID: 410512, guid: b0fddd132a921e449b42a01f6f4315b3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 410512, guid: b0fddd132a921e449b42a01f6f4315b3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.13217436
+      objectReference: {fileID: 0}
+    - target: {fileID: 410512, guid: b0fddd132a921e449b42a01f6f4315b3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.16
+      objectReference: {fileID: 0}
+    - target: {fileID: 410512, guid: b0fddd132a921e449b42a01f6f4315b3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 410512, guid: b0fddd132a921e449b42a01f6f4315b3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 410512, guid: b0fddd132a921e449b42a01f6f4315b3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 410512, guid: b0fddd132a921e449b42a01f6f4315b3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 410512, guid: b0fddd132a921e449b42a01f6f4315b3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 410512, guid: b0fddd132a921e449b42a01f6f4315b3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 410512, guid: b0fddd132a921e449b42a01f6f4315b3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 110512, guid: b0fddd132a921e449b42a01f6f4315b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1984624792}
+    - targetCorrespondingSourceObject: {fileID: 110512, guid: b0fddd132a921e449b42a01f6f4315b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1984624791}
+  m_SourcePrefab: {fileID: 100100000, guid: b0fddd132a921e449b42a01f6f4315b3, type: 3}
 --- !u!1001 &1116832073
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11340,6 +11453,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SupplyPickup
   itemType: 0
   batteryCharges: 3
+  bottleCount: 1
   interactionDistance: 2.5
   pickupThought: Oh yea I need batteries too
 --- !u!65 &1186296250
@@ -14370,11 +14484,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 99a6367dd21400147a1987217e8e50c5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RaycastSpawner
-  workLightPrefab: {fileID: 7099791787741015571, guid: 2e8e05cdaa3b4d34fb5a91f845642b60, type: 3}
+  workLightPrefab: {fileID: 859342827}
   placementLayers:
     serializedVersion: 2
     m_Bits: 256
   maxDistance: 30
+  officeOnly: 1
+  batteryCost: 1
+  maxPlacedTorches: 3
+  requireTorchPickup: 1
 --- !u!114 &1487429725
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14389,6 +14507,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FixedDistanceSpawner
   bottlePrefab: {fileID: 100, guid: ff8f54817ed643619fb35acf46f979b2, type: 3}
   bottlePlacementEnabled: 0
+  officeOnly: 1
+  startingBottles: 5
+  throwSpeed: 12
+  stunSeconds: 3
 --- !u!114 &1487429731
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14407,6 +14529,45 @@ MonoBehaviour:
   showCounter: 1
   flashlightIntensity: 5
   flashlightRange: 16
+--- !u!114 &1487429732
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1487429722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99a6367dd21400147a1987217e8e50c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RaycastSpawner
+  workLightPrefab: {fileID: 859342827}
+  placementLayers:
+    serializedVersion: 2
+    m_Bits: 307
+  maxDistance: 10
+  officeOnly: 1
+  batteryCost: 1
+  maxPlacedTorches: 3
+  requireTorchPickup: 1
+--- !u!114 &1487429733
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1487429722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6a0a13206f04c3ea779d9290c8afc26, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FixedDistanceSpawner
+  bottlePrefab: {fileID: 1984624790}
+  bottlePlacementEnabled: 0
+  officeOnly: 1
+  startingBottles: 0
+  throwSpeed: 12
+  stunSeconds: 3
 --- !u!1 &1491223906 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a581060a659a4d64dad16aed72aba480, type: 3}
@@ -20415,6 +20576,49 @@ NavMeshAgent:
   m_BaseOffset: 0
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
+--- !u!1 &1984624790 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 110512, guid: b0fddd132a921e449b42a01f6f4315b3, type: 3}
+  m_PrefabInstance: {fileID: 1096358656}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1984624791
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1984624790}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ccde542396636f4886e8745cf879522, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SupplyPickup
+  itemType: 2
+  batteryCharges: 3
+  bottleCount: 1
+  interactionDistance: 2.5
+  pickupThought: Maybe I will need this... so I can throw it maybe?
+--- !u!65 &1984624792
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1984624790}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.1377325, y: 0.26435, z: 0.1377325}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &1985208157 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a581060a659a4d64dad16aed72aba480, type: 3}
@@ -21590,6 +21794,69 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1461570992}
   m_SourcePrefab: {fileID: 100100000, guid: 761083c358c9d3040aaae11e9d672142, type: 3}
+--- !u!1001 &2113610895
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 76ee013bc50d5574d9d49754f969f065, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 8.592
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76ee013bc50d5574d9d49754f969f065, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.00000026472514
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76ee013bc50d5574d9d49754f969f065, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -4.822
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76ee013bc50d5574d9d49754f969f065, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76ee013bc50d5574d9d49754f969f065, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76ee013bc50d5574d9d49754f969f065, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76ee013bc50d5574d9d49754f969f065, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76ee013bc50d5574d9d49754f969f065, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76ee013bc50d5574d9d49754f969f065, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76ee013bc50d5574d9d49754f969f065, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 76ee013bc50d5574d9d49754f969f065, type: 3}
+      propertyPath: m_Name
+      value: LanternPickup
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 76ee013bc50d5574d9d49754f969f065, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 859342829}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 76ee013bc50d5574d9d49754f969f065, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 859342828}
+  m_SourcePrefab: {fileID: 100100000, guid: 76ee013bc50d5574d9d49754f969f065, type: 3}
 --- !u!1001 &2115631570
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -22396,3 +22663,5 @@ SceneRoots:
   - {fileID: 1821276371}
   - {fileID: 159399712}
   - {fileID: 483637114}
+  - {fileID: 1096358656}
+  - {fileID: 2113610895}

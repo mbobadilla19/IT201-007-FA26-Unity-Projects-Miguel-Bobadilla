@@ -738,6 +738,7 @@ GameObject:
   - component: {fileID: 874713004}
   - component: {fileID: 874713003}
   - component: {fileID: 874713002}
+  - component: {fileID: 874713008}
   m_Layer: 0
   m_Name: PushBox
   m_TagString: Untagged
@@ -881,6 +882,21 @@ Transform:
   - {fileID: 216095698}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &874713008
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 874713001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 746eb747436d5f046891fc83f99c16de, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BottleBoxPuzzle
+  keyToReveal: {fileID: 1101221660}
+  distanceToReveal: 0.65
+  impactImpulse: 12
 --- !u!1 &1016823751 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 9005220659476430823, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
@@ -903,6 +919,10 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 256
   maxDistance: 30
+  officeOnly: 1
+  batteryCost: 1
+  maxPlacedTorches: 3
+  requireTorchPickup: 1
 --- !u!114 &1016823753
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -916,7 +936,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FixedDistanceSpawner
   bottlePrefab: {fileID: 100, guid: ff8f54817ed643619fb35acf46f979b2, type: 3}
-  bottlePlacementEnabled: 0
+  bottlePlacementEnabled: 1
+  officeOnly: 0
+  startingBottles: 0
+  throwSpeed: 12
+  stunSeconds: 3
 --- !u!20 &1016823757 stripped
 Camera:
   m_CorrespondingSourceObject: {fileID: 9005220659476430821, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}

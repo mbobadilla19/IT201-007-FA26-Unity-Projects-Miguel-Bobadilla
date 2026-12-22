@@ -35,6 +35,9 @@ public sealed class BottleProjectile : MonoBehaviour
     {
         if (impacted) return;
         impacted = true;
+        BottleBoxPuzzle puzzle = collision.collider.GetComponentInParent<BottleBoxPuzzle>();
+        if (puzzle != null && collision.contactCount > 0)
+            puzzle.RegisterBottleHit(-collision.GetContact(0).normal, collision.GetContact(0).point);
         StalkerGuard guard = collision.collider.GetComponentInParent<StalkerGuard>();
         if (guard != null)
         {
